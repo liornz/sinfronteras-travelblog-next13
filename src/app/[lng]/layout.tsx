@@ -6,6 +6,7 @@ import './globals.css';
 
 import Footer from '@/old_components/footer/footer';
 import SideDrawer from '@/old_components/layout/sideDrawer';
+import { SerwistProvider } from '@/components/providers/serwist-provider';
 import { getAllCountriesData } from '@/utils/data-utils';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
@@ -52,12 +53,14 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
     return (
         <html lang={lng} dir={dir(lng)} suppressHydrationWarning>
             <body className={lato.className}>
-                <SideDrawer lng={lng} countriesData={countriesData} drawerWidth={drawerWidth}>
-                    {children}
-                </SideDrawer>
-                <Footer drawerWidth={drawerWidth} lng={lng} />
-                <ToastContainer />
-                <SpeedInsights />
+                <SerwistProvider>
+                    <SideDrawer lng={lng} countriesData={countriesData} drawerWidth={drawerWidth}>
+                        {children}
+                    </SideDrawer>
+                    <Footer drawerWidth={drawerWidth} lng={lng} />
+                    <ToastContainer />
+                    <SpeedInsights />
+                </SerwistProvider>
             </body>
         </html>
     );
