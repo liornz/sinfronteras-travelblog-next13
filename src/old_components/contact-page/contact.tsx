@@ -1,5 +1,5 @@
 'use client';
-import React, { useRef } from 'react';
+import React, { useTransition } from 'react';
 import styles from './contact.module.scss';
 import { useTranslation } from '../../app/i18n/client';
 import Button from './button';
@@ -11,38 +11,44 @@ type Props = {
 };
 
 const Contact: React.FC<Props> = ({ lng }) => {
-  const ref = useRef<HTMLFormElement>(null);
   const { t } = useTranslation(lng, 'contact');
+  const [pending, startTransition] = useTransition();
 
-  const actionHandler = async (formData: FormData) => {
-    const result = await contact(formData);
-    if (result.error) {
-      toast(t(result.error));
-      return;
-    }
-    ref.current?.reset();
-    toast(t('success'));
+  // onSubmit, not a form action: React resets action forms even on error, losing the visitor's message.
+  const submitHandler = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    startTransition(async () => {
+      const result = await contact(formData);
+      if (result.error) {
+        toast(t(result.error));
+        return;
+      }
+      form.reset();
+      toast(t('success'));
+    });
   };
 
   return (
     <div className={styles.container}>
       <h1>{t('title')}</h1>
-      <form ref={ref} className={styles.form} action={actionHandler}>
+      <form className={styles.form} onSubmit={submitHandler}>
         <div className={styles.row}>
           <div className={styles.control}>
             <label htmlFor="email">{t('email')}</label>
-            <input type="email" id="email" name="email" />
+            <input type="email" id="email" name="email" required maxLength={254} />
           </div>
           <div className={styles.control}>
             <label htmlFor="name">{t('name')}</label>
-            <input type="text" id="name" name="name" />
+            <input type="text" id="name" name="name" required minLength={3} maxLength={100} />
           </div>
         </div>
         <div className={styles.control}>
           <label htmlFor="message">{t('message')}</label>
-          <textarea name="message" id="message" rows={5}></textarea>
+          <textarea name="message" id="message" rows={5} required minLength={5} maxLength={5000}></textarea>
         </div>
-        <Button lng={lng} />
+        <Button lng={lng} pending={pending} />
       </form>
     </div>
   );

@@ -3,6 +3,7 @@
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
 import { Resend } from 'resend';
 import { z } from 'zod';
+import type { ActionResult } from './types';
 
 const TO = 'travelblogsinfronteras@gmail.com';
 // sinfronteras-travelblog.com must be a verified domain in Resend (DNS records in Vercel).
@@ -18,9 +19,7 @@ const schema = z.object({
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
-export type ContactResult = { error?: 'invalid' | 'failed' };
-
-export const contact = async (formData: FormData): Promise<ContactResult> => {
+export const contact = async (formData: FormData): Promise<ActionResult> => {
   const parsed = schema.safeParse({
     email: formData.get('email'),
     name: formData.get('name'),
