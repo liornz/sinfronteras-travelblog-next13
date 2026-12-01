@@ -4,137 +4,66 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import { postMetaData, countryMetaData, post } from './types';
-import { notFound } from 'next/navigation';
 
-const enContryDataDirectory = path.join(process.cwd(), 'src', 'data', 'countries-data', 'en');
-const esCountryDataDirectory = path.join(process.cwd(), 'src', 'data', 'countries-data', 'es');
+// Every path is written as path.join(process.cwd(), 'src', 'data', …) inline so Turbopack can
+// see the reads stay inside src/data; otherwise it traces (and deploys) the whole project.
+// Country/site slugs come from the URL: pages must check countryExists/siteExists first,
+// so a slug like "../.." never reaches a path.
+
+const lang = (locale: string) => (locale === 'es' ? 'es' : 'en');
+const stripMd = (fileName: string) => fileName.replace(/\.md$/, '');
 
 export function getCountryFileNames(locale: string) {
-  let dataFiles;
-  switch (locale) {
-    case 'en':
-      try {
-        dataFiles = fs.readdirSync(enContryDataDirectory);
-      } catch {
-        return notFound();
-      }
-      return dataFiles;
-    case 'es':
-      try {
-        dataFiles = fs.readdirSync(enContryDataDirectory);
-      } catch {
-        return notFound();
-      }
-      return dataFiles;
-    default:
-      try {
-        dataFiles = fs.readdirSync(enContryDataDirectory);
-      } catch {
-        return notFound();
-      }
-      return dataFiles;
-  }
+  return fs.readdirSync(path.join(process.cwd(), 'src', 'data', 'countries-data', lang(locale)));
 }
 
 export function getCountryFileData(fileIdentifier: string, locale: string) {
-  const countrySlug = fileIdentifier.replace(/\.md$/, '');
-  let filePath;
-  switch (locale) {
-    case 'es-US':
-      filePath = path.join(enContryDataDirectory, `${countrySlug}.md`);
-      break;
-    case 'es':
-      filePath = path.join(esCountryDataDirectory, `${countrySlug}.md`);
-      break;
-    default:
-      filePath = path.join(enContryDataDirectory, `${countrySlug}.md`);
-  }
-  let fileContent = '';
-  try {
-    fileContent = fs.readFileSync(filePath, 'utf-8');
-  } catch {
-    return notFound();
-  }
+  const countrySlug = stripMd(fileIdentifier);
+  const fileContent = fs.readFileSync(
+    path.join(process.cwd(), 'src', 'data', 'countries-data', lang(locale), `${countrySlug}.md`),
+    'utf-8'
+  );
   const { data, content } = matter(fileContent);
-
-  const countryData = {
-    slug: countrySlug,
-    ...(data as countryMetaData),
-    content,
-  };
-  return countryData;
+  return { slug: countrySlug, ...(data as countryMetaData), content };
 }
 
 export function getAllCountriesData(locale: string) {
-  const countryFileNames = getCountryFileNames(locale);
-  const allCountries = countryFileNames.map((fileName) => {
-    return getCountryFileData(fileName, locale);
-  });
-  return allCountries;
-}
-
-export function buildCountryDirectory(country: string, locale: string) {
-  const enDataDirectory = path.join(process.cwd(), 'src', 'data', 'destination-data', 'en', country);
-  const esDataDirectory = path.join(process.cwd(), 'src', 'data', 'destination-data', 'es', country);
-  const directory = locale === 'en' ? enDataDirectory : esDataDirectory;
-  return directory;
-}
-
-export function getFileData(country: string, locale: string, fileIdentifier: string) {
-  const directory = buildCountryDirectory(country, locale);
-  const fileSlug = fileIdentifier.replace(/\.md$/, '');
-  const filePath = path.join(directory, `${fileSlug}.md`);
-  let fileContent = '';
-  try {
-    fileContent = fs.readFileSync(filePath, 'utf-8');
-  } catch {
-    return notFound();
-  }
-  const { data, content } = matter(fileContent);
-
-  const postData = {
-    slug: fileSlug,
-    countrySlug: country,
-    ...(data as postMetaData),
-    content,
-  };
-  return postData;
+  return getCountryFileNames(locale).map((fileName) => getCountryFileData(fileName, locale));
 }
 
 export function getFileNamesPerCountry(country: string, locale: string) {
-  const directory = buildCountryDirectory(country, locale);
-  let fileNames: string[] = [];
-  try {
-    fileNames = fs.readdirSync(directory);
-  } catch {
-    return notFound();
-  }
-  return fileNames;
+  return fs.readdirSync(path.join(process.cwd(), 'src', 'data', 'destination-data', lang(locale), country));
+}
+
+export function getFileData(country: string, locale: string, fileIdentifier: string) {
+  const fileSlug = stripMd(fileIdentifier);
+  const fileContent = fs.readFileSync(
+    path.join(process.cwd(), 'src', 'data', 'destination-data', lang(locale), country, `${fileSlug}.md`),
+    'utf-8'
+  );
+  const { data, content } = matter(fileContent);
+  return { slug: fileSlug, countrySlug: country, ...(data as postMetaData), content };
 }
 
 export function getDestinationsPerCountry(country: string, locale: string) {
-  const directory = buildCountryDirectory(country, locale);
-
-  let fileNames: string[] = [];
-  try {
-    fileNames = fs.readdirSync(directory);
-  } catch {
-    return notFound();
-  }
-  const filesData = fileNames.map((file) => {
-    return getFileData(country, locale, file);
-  });
-  return filesData;
+  return getFileNamesPerCountry(country, locale).map((file) => getFileData(country, locale, file));
 }
 
 export function getFeaturedDestinations(locale: string) {
-  const countryFileNames = getCountryFileNames(locale);
-  const countrySlugs = countryFileNames.map((fileName) => fileName.replace(/\.md$/, ''));
-  let allDestinationData: post[] = [];
-  for (const country of countrySlugs) {
-    const destinations = getDestinationsPerCountry(country, locale);
-    allDestinationData = allDestinationData.concat(destinations);
-  }
-  const featuredDestinations = allDestinationData.filter((destination) => destination.isFeatured === true);
-  return featuredDestinations;
+  const destinations: post[] = getCountryFileNames(locale).flatMap((fileName) =>
+    getDestinationsPerCountry(stripMd(fileName), locale)
+  );
+  return destinations.filter((destination) => destination.isFeatured === true);
+}
+
+// URL params are user input: only accept slugs that exist on disk (unknown → 404).
+export function countryExists(country: string, locale: string) {
+  return getCountryFileNames(locale).some((fileName) => stripMd(fileName) === country);
+}
+
+export function siteExists(country: string, locale: string, site: string) {
+  return (
+    countryExists(country, locale) &&
+    getFileNamesPerCountry(country, locale).some((fileName) => stripMd(fileName) === site)
+  );
 }

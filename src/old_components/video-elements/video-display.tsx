@@ -13,16 +13,13 @@ interface Props {
 
 const VideoDisplay: React.FC<Props> = (props) => {
   const { show, toggle, youtubeId } = props;
-  const [width, setWidth] = useState(1280);
-  const [height, setHeight] = useState(720);
+  const [{ width, height }, setSize] = useState({ width: 1280, height: 720 });
+  // Window size is only known on the client: measure after mount (SSR renders the default).
   useEffect(() => {
-    if (window.innerWidth <= 600) {
-      setWidth((window.innerWidth * 90) / 100);
-      setHeight((window.innerWidth * 45) / 100);
-    } else {
-      setWidth((window.innerWidth * 60) / 100);
-      setHeight((window.innerWidth * 30) / 100);
-    }
+    const w = window.innerWidth;
+    const small = w <= 600;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setSize({ width: (w * (small ? 90 : 60)) / 100, height: (w * (small ? 45 : 30)) / 100 });
   }, []);
   const opts: YouTubeProps['opts'] = {
     height,

@@ -22,7 +22,6 @@ import LanguageIcon from '@mui/icons-material/Language';
 import Toolbar from '@mui/material/Toolbar';
 import Logo from './logo';
 import Link from 'next/link';
-import { Trans } from 'react-i18next/TransWithoutContext';
 import { useTranslation } from '../../app/i18n/client';
 import { usePathname } from 'next/navigation';
 

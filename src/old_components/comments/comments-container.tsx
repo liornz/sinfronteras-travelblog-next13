@@ -23,7 +23,7 @@ const getComments = async (countrySlug: string, destinationSlug: string) => {
     return comments;
     } catch (error) {
     // Only log error if not in build environment or if it's a real error (not just network restriction during SSG)
-    if (process.env.NODE_ENV !== 'production' || (error as any).code !== 'ENOTFOUND') {
+    if (process.env.NODE_ENV !== 'production' || (error as { code?: string }).code !== 'ENOTFOUND') {
       console.error('Failed to fetch comments from MongoDB:', error);
     }
     return []; // Return empty array if DB connection fails during build
