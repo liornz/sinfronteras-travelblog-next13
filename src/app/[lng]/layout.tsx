@@ -2,6 +2,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import { dir } from 'i18next';
 import type { Metadata, Viewport } from 'next';
 import { Lato } from 'next/font/google';
+import './preflight.css';
 import './globals.css';
 
 import Footer from '@/old_components/footer/footer';
