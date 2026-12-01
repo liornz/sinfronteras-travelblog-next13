@@ -6,5 +6,8 @@
   "button": "Submit",
   "submitting": "Submitting...",
   "list-title": "Comments",
-  "validate": "Please enter valid inputs!"
+  "validate": "Please enter valid inputs!",
+  "invalid": "Please check your email, name and comment.",
+  "failed": "Something went wrong. Please try again later.",
+  "success": "Thanks for your comment!"
 }

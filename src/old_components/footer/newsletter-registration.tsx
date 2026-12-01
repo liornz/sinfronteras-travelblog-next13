@@ -1,11 +1,10 @@
 'use client';
 
-import React, { useRef } from 'react';
+import React, { useTransition } from 'react';
 import styles from './newsletter-registration.module.scss';
 import { useTranslation } from '../../app/i18n/client';
 import { register } from '@/actions/newsletter-registration';
 import { toast } from 'react-toastify';
-import { z } from 'zod';
 
 type NewsletterProps = {
   lng: string;
@@ -13,26 +12,22 @@ type NewsletterProps = {
 
 const Newsletter: React.FC<NewsletterProps> = ({ lng }) => {
   const { t } = useTranslation(lng, 'footer');
-  const ref = useRef<HTMLFormElement>(null);
+  const [pending, startTransition] = useTransition();
 
-  const actionHandler = async (formData: FormData) => {
-    const email = formData.get('email');
-    ref.current?.reset();
-    if (typeof email !== 'string') {
-      return;
-    }
-
-    if (z.string().email().safeParse(email).success === false) {
-      toast(t('invalid'));
-      return;
-    }
-
-    const result = await register(email);
-    if (result?.error instanceof Error) {
-      toast(result.error.message);
-    } else {
+  // onSubmit, not a form action: React resets action forms even on error.
+  const submitHandler = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const email = new FormData(form).get('email');
+    startTransition(async () => {
+      const result = await register(email);
+      if (result.error) {
+        toast(t(result.error));
+        return;
+      }
+      form.reset();
       toast(t('success'));
-    }
+    });
   };
 
   return (
@@ -41,9 +36,9 @@ const Newsletter: React.FC<NewsletterProps> = ({ lng }) => {
         <strong>{t('newsletter-main')}</strong>
       </p>
       <p>{t('newsletter-sub')}</p>
-      <form ref={ref} action={actionHandler}>
-        <input type="email" name="email" id="user-email" placeholder={t('placeholder') as string} />
-        <button>{t('button')}</button>
+      <form onSubmit={submitHandler}>
+        <input type="email" name="email" id="user-email" required maxLength={254} placeholder={t('placeholder') as string} />
+        <button disabled={pending}>{t('button')}</button>
       </form>
     </div>
   );
