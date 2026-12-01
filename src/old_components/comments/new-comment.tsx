@@ -6,6 +6,7 @@ import { useTranslation } from '../../app/i18n/client';
 import { addComment } from '@/actions/comments';
 import Button from './button';
 import { toast } from 'react-toastify';
+import Honeypot from '@/components/forms/honeypot';
 
 interface Props {
   lng: string;
@@ -50,6 +51,7 @@ const NewComment: React.FC<Props> = (props) => {
         <label htmlFor="comment">{t('comment')}</label>
         <textarea name="comment" id="comment" rows={5} required minLength={2} maxLength={2000}></textarea>
       </div>
+      <Honeypot />
       <Button lng={lng} pending={pending} />
     </form>
   );

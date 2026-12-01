@@ -4,6 +4,7 @@ import { languages } from '@/app/i18n/settings';
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
 import { revalidatePath } from 'next/cache';
 import { z } from 'zod';
+import { isBot } from './honeypot';
 import type { ActionResult } from './types';
 
 const slug = z.string().regex(/^[a-z0-9-]{1,100}$/);
@@ -22,6 +23,7 @@ export const addComment = async (
   destinationSlug: string,
   lng: string
 ): Promise<ActionResult> => {
+  if (isBot(formData)) return {};
   const parsed = schema.safeParse({
     countrySlug,
     destinationSlug,

@@ -5,6 +5,7 @@ import { useTranslation } from '../../app/i18n/client';
 import Button from './button';
 import { contact } from '@/actions/contact';
 import { toast } from 'react-toastify';
+import Honeypot from '@/components/forms/honeypot';
 
 type Props = {
   lng: string;
@@ -48,6 +49,7 @@ const Contact: React.FC<Props> = ({ lng }) => {
           <label htmlFor="message">{t('message')}</label>
           <textarea name="message" id="message" rows={5} required minLength={5} maxLength={5000}></textarea>
         </div>
+        <Honeypot />
         <Button lng={lng} pending={pending} />
       </form>
     </div>

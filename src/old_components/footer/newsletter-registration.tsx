@@ -4,6 +4,7 @@ import React, { useTransition } from 'react';
 import styles from './newsletter-registration.module.scss';
 import { useTranslation } from '../../app/i18n/client';
 import { register } from '@/actions/newsletter-registration';
+import Honeypot from '@/components/forms/honeypot';
 import { toast } from 'react-toastify';
 
 type NewsletterProps = {
@@ -18,9 +19,9 @@ const Newsletter: React.FC<NewsletterProps> = ({ lng }) => {
   const submitHandler = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
-    const email = new FormData(form).get('email');
+    const formData = new FormData(form);
     startTransition(async () => {
-      const result = await register(email);
+      const result = await register(formData);
       if (result.error) {
         toast(t(result.error));
         return;
@@ -37,6 +38,7 @@ const Newsletter: React.FC<NewsletterProps> = ({ lng }) => {
       </p>
       <p>{t('newsletter-sub')}</p>
       <form onSubmit={submitHandler}>
+        <Honeypot />
         <input type="email" name="email" id="user-email" required maxLength={254} placeholder={t('placeholder') as string} />
         <button disabled={pending}>{t('button')}</button>
       </form>
