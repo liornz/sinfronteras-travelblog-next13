@@ -1,4 +1,5 @@
-import { getCountryFileNames, getFileData, getFileNamesPerCountry } from '../../../../../utils/data-utils';
+import { notFound } from 'next/navigation';
+import { getCountryFileNames, getFileData, getFileNamesPerCountry, siteExists } from '../../../../../utils/data-utils';
 
 import CommentsContainer from '@/old_components/comments/comments-container';
 import { Metadata } from 'next';
@@ -11,6 +12,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, site, lng } = await params;
+  if (!siteExists(country, lng, site)) notFound();
   const siteData = getFileData(country, lng, site);
 
   return {
@@ -21,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const SingleDestinationPage: React.FC<Props> = async ({ params }) => {
   const { lng, country, site } = await params;
-
+  if (!siteExists(country, lng, site)) notFound();
   const siteData = getFileData(country, lng, site);
 
   return (

@@ -1,3 +1,5 @@
+// TS 6 no longer auto-loads every @types package: pull in the global `google` namespace explicitly.
+/// <reference types="google.maps" />
 'use client';
 import { useEffect } from 'react';
 import styles from './map.module.scss';

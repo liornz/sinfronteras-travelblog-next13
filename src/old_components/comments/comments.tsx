@@ -5,11 +5,13 @@ import CommentList from './comments-list';
 import styles from './comments.module.scss';
 import NewComment from './new-comment';
 
+import { commentData } from '../../utils/types';
+
 interface Props {
   destinationSlug: string;
   countrySlug: string;
   lng: string;
-  initialComments: any[]; // Add proper type based on your comment structure
+  initialComments: commentData[];
 }
 
 const Comments: React.FC<Props> = (props) => {

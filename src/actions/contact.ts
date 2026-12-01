@@ -10,7 +10,7 @@ const TO = 'travelblogsinfronteras@gmail.com';
 const FROM = 'Sin Fronteras website <noreply@sinfronteras-travelblog.com>';
 
 const schema = z.object({
-  email: z.string().email().max(254),
+  email: z.email().max(254),
   name: z.string().trim().min(3).max(100),
   message: z.string().trim().min(5).max(5000),
 });

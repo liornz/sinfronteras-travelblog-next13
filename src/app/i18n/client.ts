@@ -25,20 +25,23 @@ i18next
     });
 
 export function useTranslation(lng: string, ns: string, options: Record<string, unknown> = {}) {
-    const ret = useTranslationOrg(ns, options);
+    const [cookies, setCookie] = useCookies([cookieName]);
+    // On the server, pin the page's language per call instead of switching the shared
+    // i18next instance: /en and /es prerender in the same process, so changeLanguage()
+    // let one page's language leak into the other (Spanish HTML on /en → hydration #418).
+    const pinLng = runsOnServerSide && !!lng;
+    const ret = useTranslationOrg(ns, pinLng ? { ...options, lng } : options);
     const { i18n } = ret;
 
-    if (runsOnServerSide && lng && i18n.resolvedLanguage !== lng) {
-        i18n.changeLanguage(lng);
-    } else {
+    if (!pinLng) {
         // eslint-disable-next-line react-hooks/rules-of-hooks
         const [activeLng, setActiveLng] = useState(i18n.resolvedLanguage);
-        // eslint-disable-next-line react-hooks/rules-of-hooks
-        const [cookies, setCookie] = useCookies([cookieName]);
 
         // eslint-disable-next-line react-hooks/rules-of-hooks
         useEffect(() => {
             if (activeLng === i18n.resolvedLanguage) return;
+            // Re-render when i18next switches language (react-i18next app-router pattern).
+            // eslint-disable-next-line react-hooks/set-state-in-effect
             setActiveLng(i18n.resolvedLanguage);
         }, [activeLng, i18n.resolvedLanguage]);
 

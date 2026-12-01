@@ -1,4 +1,4 @@
-import { MongoClient } from 'mongodb';
+import { Document, Filter, MongoClient, Sort } from 'mongodb';
 import 'server-only';
 import { commentData } from './types';
 
@@ -13,13 +13,13 @@ export const connectDatabase = async () => {
     });
     return client;
 };
-export const insertDucument = async (client: MongoClient, collection: string, document: {}) => {
+export const insertDucument = async (client: MongoClient, collection: string, document: Document) => {
     const db = client.db();
     const result = await db.collection(collection).insertOne(document);
     return result;
 };
 
-export const getAllDocuments = async (client: MongoClient, collection: string, filter: {}, sort: {}) => {
+export const getAllDocuments = async (client: MongoClient, collection: string, filter: Filter<Document>, sort: Sort) => {
     const db = client.db();
     const documents = await db.collection(collection).find(filter).sort(sort).toArray();
 

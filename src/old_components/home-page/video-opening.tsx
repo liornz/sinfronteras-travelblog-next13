@@ -1,9 +1,6 @@
 import styles from './video-opening.module.scss';
 
-interface Props {}
-
-const VideoOpening: React.FC<Props> = (props) => {
-  const {} = props;
+const VideoOpening: React.FC = () => {
   return (
     <div className={styles.video_container}>
       <video autoPlay loop muted poster="/images/background/mapa-verde-small.jpg" className={styles.video} width="100%">

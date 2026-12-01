@@ -22,7 +22,6 @@ import LanguageIcon from '@mui/icons-material/Language';
 import Toolbar from '@mui/material/Toolbar';
 import Logo from './logo';
 import Link from 'next/link';
-import { Trans } from 'react-i18next/TransWithoutContext';
 import { useTranslation } from '../../app/i18n/client';
 import { usePathname } from 'next/navigation';
 
@@ -137,6 +136,8 @@ export default function SideDrawer(props: Props) {
           sx={{
             display: { xs: 'block', md: 'none' },
             '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
+            // MUI 9 narrowed the icon column to 36px; keep the 56px the menu was designed with.
+            '& .MuiListItemIcon-root': { minWidth: 56 },
           }}
         >
           {drawer}
@@ -146,6 +147,8 @@ export default function SideDrawer(props: Props) {
           sx={{
             display: { xs: 'none', md: 'block' },
             '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
+            // MUI 9 narrowed the icon column to 36px; keep the 56px the menu was designed with.
+            '& .MuiListItemIcon-root': { minWidth: 56 },
           }}
           open
         >
