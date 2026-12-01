@@ -136,6 +136,8 @@ export default function SideDrawer(props: Props) {
           sx={{
             display: { xs: 'block', md: 'none' },
             '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
+            // MUI 9 narrowed the icon column to 36px; keep the 56px the menu was designed with.
+            '& .MuiListItemIcon-root': { minWidth: 56 },
           }}
         >
           {drawer}
@@ -145,6 +147,8 @@ export default function SideDrawer(props: Props) {
           sx={{
             display: { xs: 'none', md: 'block' },
             '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
+            // MUI 9 narrowed the icon column to 36px; keep the 56px the menu was designed with.
+            '& .MuiListItemIcon-root': { minWidth: 56 },
           }}
           open
         >

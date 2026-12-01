@@ -7,12 +7,12 @@ import './globals.css';
 
 import Footer from '@/old_components/footer/footer';
 import SideDrawer from '@/old_components/layout/sideDrawer';
+import CookiesProviderWrapper from '@/components/providers/cookies-provider';
 import { SerwistProvider } from '@/components/providers/serwist-provider';
 import { getAllCountriesData } from '@/utils/data-utils';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import '../../../styles/globals.scss';
-// import { CookiesProvider } from 'react-cookie'; // Not needed for v6
 
 const lato = Lato({ subsets: ['latin'], weight: ['400', '700'] });
 
@@ -55,11 +55,14 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
         <html lang={lng} dir={dir(lng)} suppressHydrationWarning>
             <body className={lato.className}>
                 <SerwistProvider>
-                    <SideDrawer lng={lng} countriesData={countriesData} drawerWidth={drawerWidth}>
-                        {children}
-                    </SideDrawer>
-                    <Footer drawerWidth={drawerWidth} lng={lng} />
-                    <ToastContainer />
+                    {/* react-cookie 8: useCookies needs a provider */}
+                    <CookiesProviderWrapper>
+                        <SideDrawer lng={lng} countriesData={countriesData} drawerWidth={drawerWidth}>
+                            {children}
+                        </SideDrawer>
+                        <Footer drawerWidth={drawerWidth} lng={lng} />
+                        <ToastContainer />
+                    </CookiesProviderWrapper>
                     <SpeedInsights />
                 </SerwistProvider>
             </body>
