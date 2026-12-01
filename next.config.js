@@ -1,19 +1,11 @@
 /** @type {import('next').NextConfig} */
-const runtimeCaching = require('./cache');
-
-const withPWA = require('next-pwa')({
-  dest: 'public',
-  runtimeCaching,
-  dynamicStartUrl: false,
-  buildExcludes: [/middleware-manifest.json$/],
-});
-
-const nextConfig = withPWA({
+// PWA: the service worker is built by `serwist build` (see serwist.config.mjs, src/app/sw.ts).
+const nextConfig = {
   turbopack: {},
   sassOptions: {
     api: 'modern-compiler',
     silenceDeprecations: ['legacy-js-api'],
   },
-});
+};
 
 module.exports = nextConfig;
