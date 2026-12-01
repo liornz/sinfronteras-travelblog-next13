@@ -1,16 +1,28 @@
 'use server';
 
-import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
+import { connectDatabase } from '@/utils/mongodb-utils';
+import { z } from 'zod';
+import type { ActionResult } from './types';
 
-export const register = async (email: string) => {
+const schema = z.email().max(254);
+
+export const register = async (email: unknown): Promise<ActionResult> => {
+  const parsed = schema.safeParse(typeof email === 'string' ? email.trim().toLowerCase() : email);
+  if (!parsed.success) return { error: 'invalid' };
+
   let client;
   try {
     client = await connectDatabase();
-    await insertDucument(client, 'newsletter', { email, date: new Date() });
+    // Upsert so subscribing twice doesn't create duplicates.
+    await client
+      .db()
+      .collection('newsletter')
+      .updateOne({ email: parsed.data }, { $setOnInsert: { email: parsed.data, date: new Date() } }, { upsert: true });
   } catch (error) {
-    return {
-      error,
-    };
+    console.error('Failed to register newsletter email:', error);
+    return { error: 'failed' };
+  } finally {
+    await client?.close();
   }
-  client.close();
+  return {};
 };

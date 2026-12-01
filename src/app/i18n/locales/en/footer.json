@@ -7,5 +7,6 @@
   "button": "JOIN",
   "validate": "Enter valid Email!",
   "invalid": "Invalid Email!",
-  "success": "Thank you for subscribing!"
+  "success": "Thank you for subscribing!",
+  "failed": "Something went wrong. Please try again later."
 }

@@ -7,5 +7,6 @@
   "button": "JUNTAR",
   "validate": "¡Ingrese entradas válidas!",
   "invalid": "Email inválido",
-  "success": "¡Gracias por suscribirte!"
+  "success": "¡Gracias por suscribirte!",
+  "failed": "Algo salió mal. Inténtalo de nuevo más tarde."
 }
