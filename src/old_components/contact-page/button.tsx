@@ -1,13 +1,12 @@
 import styles from './contact.module.scss';
 import { useTranslation } from '../../app/i18n/client';
-import { useFormStatus } from 'react-dom';
 
 type Props = {
   lng: string;
+  pending: boolean;
 };
 
-export default function Button({ lng }: Props) {
+export default function Button({ lng, pending }: Props) {
   const { t } = useTranslation(lng, 'contact');
-  const { pending } = useFormStatus();
-  return <button className={styles.button}>{pending ? t('submitting') : t('button')}</button>;
+  return <button className={styles.button} disabled={pending}>{pending ? t('submitting') : t('button')}</button>;
 }
