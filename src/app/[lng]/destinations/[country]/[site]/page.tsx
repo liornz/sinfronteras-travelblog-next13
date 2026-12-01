@@ -6,6 +6,9 @@ import { Metadata } from 'next';
 import SelectedVideo from '../../../../../old_components/single-destination-page/selected-video';
 import SiteInfo from '../../../../../old_components/single-destination-page/site-info';
 
+// Re-render hourly so comments stay current even if the DB was down during the build.
+export const revalidate = 3600;
+
 interface Props {
   params: Promise<{ lng: string; country: string; site: string }>;
 }
