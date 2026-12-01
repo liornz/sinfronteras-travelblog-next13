@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import AllDestinations from '../../../../old_components/destinations/all-destinations';
-import { getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '../../../../utils/data-utils';
+import { notFound } from 'next/navigation';
+import { countryExists, getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '../../../../utils/data-utils';
 
 interface Props {
   params: Promise<{ lng: string; country: string }>;
@@ -8,6 +9,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, lng } = await params;
+  if (!countryExists(country, lng)) notFound();
   const countryData = getCountryFileData(country, lng);
 
   return {
@@ -18,6 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const DestinationsPerCountry: React.FC<Props> = async ({ params }) => {
   const { lng, country } = await params;
+  if (!countryExists(country, lng)) notFound();
   const countryData = getCountryFileData(country, lng);
   const destinations = getDestinationsPerCountry(country, lng);
   return <AllDestinations lng={lng} destinations={destinations} country={countryData} />;
