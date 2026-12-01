@@ -21,12 +21,12 @@ const getComments = async (countrySlug: string, destinationSlug: string) => {
     );
     client.close();
     return comments;
-    } catch (error) {
-    // Only log error if not in build environment or if it's a real error (not just network restriction during SSG)
-    if (process.env.NODE_ENV !== 'production' || (error as { code?: string }).code !== 'ENOTFOUND') {
-      console.error('Failed to fetch comments from MongoDB:', error);
-    }
-    return []; // Return empty array if DB connection fails during build
+  } catch (error) {
+    // At build time, don't fail the deploy: render without comments; ISR fills them in later.
+    // At runtime (ISR), rethrow so Next keeps serving the last good page instead of an empty list.
+    if (process.env.NEXT_PHASE !== 'phase-production-build') throw error;
+    console.error('Failed to fetch comments from MongoDB:', error);
+    return [];
   }
 };
 
