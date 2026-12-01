@@ -41,6 +41,7 @@ export function useTranslation(lng: string, ns: string, options: Record<string, 
         useEffect(() => {
             if (activeLng === i18n.resolvedLanguage) return;
             // Re-render when i18next switches language (react-i18next app-router pattern).
+            // eslint-disable-next-line react-hooks/set-state-in-effect
             setActiveLng(i18n.resolvedLanguage);
         }, [activeLng, i18n.resolvedLanguage]);
 
