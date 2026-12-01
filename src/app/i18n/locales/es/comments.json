@@ -6,5 +6,8 @@
   "button": "Enviar",
   "submitting": "Enviando...",
   "list-title": "Comentarios",
-  "validate": "¡Ingrese entradas válidas!"
+  "validate": "¡Ingrese entradas válidas!",
+  "invalid": "Revisa tu correo, nombre y comentario.",
+  "failed": "Algo salió mal. Inténtalo de nuevo más tarde.",
+  "success": "¡Gracias por tu comentario!"
 }

@@ -10,8 +10,7 @@ import SideDrawer from '@/old_components/layout/sideDrawer';
 import CookiesProviderWrapper from '@/components/providers/cookies-provider';
 import { SerwistProvider } from '@/components/providers/serwist-provider';
 import { getAllCountriesData } from '@/utils/data-utils';
-import { ToastContainer } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+import ToastProvider from '@/components/providers/toast-provider';
 import '../../../styles/globals.scss';
 
 const lato = Lato({ subsets: ['latin'], weight: ['400', '700'] });
@@ -61,7 +60,7 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
                             {children}
                         </SideDrawer>
                         <Footer drawerWidth={drawerWidth} lng={lng} />
-                        <ToastContainer />
+                        <ToastProvider />
                     </CookiesProviderWrapper>
                     <SpeedInsights />
                 </SerwistProvider>

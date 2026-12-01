@@ -1,28 +1,48 @@
 'use server';
 
+import { languages } from '@/app/i18n/settings';
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
 import { revalidatePath } from 'next/cache';
+import { z } from 'zod';
+import type { ActionResult } from './types';
 
-export const addComment = async (formData: FormData, countrySlug: string, destinationSlug: string, lng: string) => {
-  const email = formData.get('email');
-  const name = formData.get('name');
-  const comment = formData.get('comment');
+const slug = z.string().regex(/^[a-z0-9-]{1,100}$/);
+
+const schema = z.object({
+  countrySlug: slug,
+  destinationSlug: slug,
+  email: z.email().max(254),
+  name: z.string().trim().min(2).max(100),
+  text: z.string().trim().min(2).max(2000),
+});
+
+export const addComment = async (
+  formData: FormData,
+  countrySlug: string,
+  destinationSlug: string,
+  lng: string
+): Promise<ActionResult> => {
+  const parsed = schema.safeParse({
+    countrySlug,
+    destinationSlug,
+    email: formData.get('email'),
+    name: formData.get('name'),
+    text: formData.get('comment'),
+  });
+  if (!parsed.success || !languages.includes(lng)) return { error: 'invalid' };
+
   let client;
   try {
     client = await connectDatabase();
-    const newComment = {
-      countrySlug,
-      destinationSlug,
-      email,
-      name,
-      text: comment,
-    };
-    await insertDucument(client, 'comments', newComment);
+    await insertDucument(client, 'comments', { ...parsed.data, date: new Date() });
   } catch (error) {
-    return {
-      error,
-    };
+    console.error('Failed to save comment:', error);
+    return { error: 'failed' };
+  } finally {
+    await client?.close();
   }
-  client.close();
-  revalidatePath(`/${lng}/destinations/${countrySlug}/${destinationSlug}`);
+
+  // Comments are shared across languages, so refresh every language version of the page.
+  for (const l of languages) revalidatePath(`/${l}/destinations/${parsed.data.countrySlug}/${parsed.data.destinationSlug}`);
+  return {};
 };
