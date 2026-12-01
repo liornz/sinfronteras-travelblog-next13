@@ -21,13 +21,16 @@ export const insertDucument = async (client: MongoClient, collection: string, do
 
 export const getAllDocuments = async (client: MongoClient, collection: string, filter: Filter<Document>, sort: Sort) => {
     const db = client.db();
-    const documents = await db.collection(collection).find(filter).sort(sort).toArray();
+    // Only public fields: the email must not reach the page (it ends up in the HTML).
+    const documents = await db
+        .collection(collection)
+        .find(filter, { projection: { name: 1, text: 1 } })
+        .sort(sort)
+        .toArray();
 
-    // Convert MongoDB documents to plain objects and transform _id to string
-    const plainDocuments = documents.map((doc) => ({
-        ...doc,
-        _id: doc._id.toString(), // Convert ObjectId to string
+    return documents.map((doc): commentData => ({
+        _id: doc._id.toString(),
+        name: String(doc.name ?? ''),
+        text: String(doc.text ?? ''),
     }));
-
-    return plainDocuments as unknown as commentData[];
 };

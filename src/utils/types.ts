@@ -1,4 +1,3 @@
-import { Document, ObjectId, WithId } from 'mongodb';
 
 export type location = {
   lat: number;
@@ -34,12 +33,12 @@ export type postMetaData = {
   zoom: number;
 };
 
-export interface commentData extends WithId<Document> {
-  _id: ObjectId;
-  email: string;
+// Public shape sent to the browser: commenters' emails stay in the DB.
+export type commentData = {
+  _id: string;
   name: string;
   text: string;
-}
+};
 
 export type enteredCommentData = {
   email: string;

@@ -35,13 +35,10 @@ const CommentsList: React.FC<Props> = (props) => {
       return (
         <ul className={styles.comments}>
           {comments.map((comment) => (
-            <li key={comment._id.toString()} className={styles.comment}>
-              <div>
-                <p className={styles.name}>
-                  <strong>{comment.name}</strong>
-                </p>
-                <p className={styles.email}>{comment.email}</p>
-              </div>
+            <li key={comment._id} className={styles.comment}>
+              <p className={styles.name}>
+                <strong>{comment.name}</strong>
+              </p>
               <p className={styles.text}>{comment.text}</p>
             </li>
           ))}
