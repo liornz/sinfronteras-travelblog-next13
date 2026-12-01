@@ -7,5 +7,6 @@
   "validate": "Please enter valid inputs!",
   "submitting": "Submitting...",
   "invalid": "Invalid input!",
-  "success": "Thank you for your message!"
+  "success": "Thank you for your message!",
+  "failed": "Sorry, your message could not be sent. Please try again later or email travelblogsinfronteras@gmail.com."
 }

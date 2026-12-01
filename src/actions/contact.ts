@@ -1,55 +1,60 @@
 'use server';
 
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
+import { Resend } from 'resend';
 import { z } from 'zod';
-const sgMail = require('@sendgrid/mail');
-sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 
-export const contact = async (formData: FormData) => {
-  const email = formData.get('email');
-  const name = formData.get('name');
-  const message = formData.get('message');
+const TO = 'travelblogsinfronteras@gmail.com';
+// sinfronteras-travelblog.com must be a verified domain in Resend (DNS records in Vercel).
+// No mailbox behind it: replies go to replyTo (the visitor).
+const FROM = 'Sin Fronteras website <noreply@sinfronteras-travelblog.com>';
 
+const schema = z.object({
+  email: z.string().email().max(254),
+  name: z.string().trim().min(3).max(100),
+  message: z.string().trim().min(5).max(5000),
+});
+
+const escapeHtml = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+export type ContactResult = { error?: 'invalid' | 'failed' };
+
+export const contact = async (formData: FormData): Promise<ContactResult> => {
+  const parsed = schema.safeParse({
+    email: formData.get('email'),
+    name: formData.get('name'),
+    message: formData.get('message'),
+  });
+  if (!parsed.success) return { error: 'invalid' };
+  const { email, name, message } = parsed.data;
+
+  // Email first: it is what the visitor is waiting on. The DB copy is a record and
+  // must not block or fail the send.
   try {
-    const schema = z.object({
-      email: z.string().email(),
-      name: z.string().min(3),
-      message: z.string().min(5),
+    // Created per call: the constructor throws when RESEND_API_KEY is unset (e.g. local builds).
+    const { error } = await new Resend(process.env.RESEND_API_KEY).emails.send({
+      to: TO,
+      from: FROM,
+      replyTo: email,
+      subject: `Sin Fronteras - Contact Form - ${name.replace(/\s+/g, ' ')}`,
+      text: `New message from ${name} - ${email}\n\n${message}`,
+      html: `<h2>New message from ${escapeHtml(name)} - ${escapeHtml(email)}</h2><hr><p>${escapeHtml(message).replace(/\n/g, '<br>')}</p>`,
     });
-    schema.parse({
-      email,
-      name,
-      message,
-    });
+    if (error) throw error;
   } catch (error) {
-    return {
-      error: 'Invalid input',
-    };
+    console.error('contact form: Resend send failed', error);
+    return { error: 'failed' };
   }
-
-  const msg = {
-    to: 'travelblogsinfronteras@gmail.com',
-    from: 'info@sinfronteras-travelblog.com',
-    subject: 'Sin-Fronteras - Contact Form',
-    html: `<h2>New Message from ${name} - ${email}</h2><hr><p>${message}</p>`,
-  };
-
-  const newMessage = {
-    email,
-    name,
-    message,
-    date: new Date(),
-  };
 
   let client;
   try {
     client = await connectDatabase();
-    await sgMail.send(msg);
-    await insertDucument(client, 'messages', newMessage);
+    await insertDucument(client, 'messages', { email, name, message, date: new Date() });
   } catch (error) {
-    return {
-      error,
-    };
+    console.error('contact form: saving message to MongoDB failed', error);
+  } finally {
+    await client?.close();
   }
-  client.close();
+  return {};
 };

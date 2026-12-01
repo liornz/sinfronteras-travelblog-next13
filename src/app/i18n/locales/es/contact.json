@@ -7,5 +7,6 @@
   "validate": "¡Ingrese entradas válidas!",
   "submitting": "Enviando...",
   "invalid": "¡Entradas inválidas!",
-  "success": "¡Gracias por tu mensaje!"
+  "success": "¡Gracias por tu mensaje!",
+  "failed": "Lo sentimos, tu mensaje no se pudo enviar. Inténtalo más tarde o escribe a travelblogsinfronteras@gmail.com."
 }
