@@ -2,11 +2,14 @@
 
 import { connectDatabase } from '@/utils/mongodb-utils';
 import { z } from 'zod';
+import { isBot } from './honeypot';
 import type { ActionResult } from './types';
 
 const schema = z.email().max(254);
 
-export const register = async (email: unknown): Promise<ActionResult> => {
+export const register = async (formData: FormData): Promise<ActionResult> => {
+  if (isBot(formData)) return {};
+  const email = formData.get('email');
   const parsed = schema.safeParse(typeof email === 'string' ? email.trim().toLowerCase() : email);
   if (!parsed.success) return { error: 'invalid' };
 

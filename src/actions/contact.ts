@@ -3,6 +3,7 @@
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
 import { Resend } from 'resend';
 import { z } from 'zod';
+import { isBot } from './honeypot';
 import type { ActionResult } from './types';
 
 const TO = 'travelblogsinfronteras@gmail.com';
@@ -20,6 +21,7 @@ const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
 export const contact = async (formData: FormData): Promise<ActionResult> => {
+  if (isBot(formData)) return {};
   const parsed = schema.safeParse({
     email: formData.get('email'),
     name: formData.get('name'),
