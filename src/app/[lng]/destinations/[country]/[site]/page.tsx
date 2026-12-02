@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { excerpt } from '@/lib/excerpt';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -33,10 +34,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, site, lng } = await params;
   if (!siteExists(country, lng, site)) notFound();
   const siteData = getFileData(country, lng, site);
+  const title = `Sin Fronteras - ${siteData.title}`;
+  const description = excerpt(siteData.content) || siteData.subtitle || `Sin Fronteras Travel Blog - ${siteData.title}`;
   return {
-    title: `Sin Fronteras - ${siteData.title}`,
-    description: siteData.subtitle || `Sin Fronteras Travel Blog - ${siteData.title}`,
-    openGraph: { images: [`https://i.ytimg.com/vi/${siteData.youtubeId}/maxresdefault.jpg`] },
+    title,
+    description,
+    openGraph: { title, description, images: [`https://i.ytimg.com/vi/${siteData.youtubeId}/maxresdefault.jpg`] },
   };
 }
 
