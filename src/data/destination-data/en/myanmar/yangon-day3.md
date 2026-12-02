@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Yangon is the largest and oldest city and capital of Myanmar (Burma) and the one with the most colonial buildings in all of Southeast Asia. Its historical importance as a port of commerce for centuries, made it home to a melting pot of ethnicities and religions so today, in its streets, tradition, culture and modernity are breathed. In this episode we will learn a little more about the harsh history of this country as we will also get on and walk on a train around the city of Yangon.
+On our last day in Yangon we look at the harder side of the country's story: kings and colonies, the struggle for independence and the heroes who paid a high price for freedom.
+
+Then we hop on the famous Circular Train, a slow and wonderful ride around the city where daily life unfolds inside the carriages and in the markets along the tracks: vendors, families, monks and smiles everywhere. It is the best way to say goodbye to Yangon and to understand the soul of its people.

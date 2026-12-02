@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Ayutthaya and its ruins is one of the must-see for those who want to travel to Thailand, get to know the history of the country and explore its archaeological sites. Located just over 70 km from Bangkok, Ayutthaya is an ideal visit whether on a single day from Bangkok or as a stop on your route to northern Thailand.
+Just over 70 kilometers from Bangkok lie the ruins of Ayutthaya, capital of the kingdom of Siam for more than four centuries and today a UNESCO World Heritage Site. It is the perfect day trip from Bangkok or a stop on your way north.
+
+We explore it by bicycle and tuk-tuk among temples and stupas, find the famous Buddha head wrapped in the roots of a tree at Wat Mahathat, climb Wat Ratchaburana and visit the giant reclining Buddha of Wat Lokayasutharam. We end the day by the river with a golden sunset. History, mystery and magic.

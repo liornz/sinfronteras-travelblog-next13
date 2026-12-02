@@ -14,5 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of Sin Fronteras we begin our journey through the warm island of Malta, more precisely through its capital Valletta.
-In this first episode we are introduced to its long history and to those legendary knights with heavy and shiny armour, as well as start to visit some of the places that should not be avoided in your itinerary if you visit this amazing and warm archipelago.
+Good day world, good day travelers! Today we begin our journey through Malta, a small, sunny archipelago in the middle of the Mediterranean, starting with its capital, Valletta.
+
+In this first episode we dive into the long history of the island and meet the legendary Knights of Saint John, with their shining armor and their fortress city built after the Great Siege. We walk its honey-colored streets, look out over the Grand Harbour, and of course taste a warm pastizzi along the way. These are the places that cannot be missing from your itinerary.

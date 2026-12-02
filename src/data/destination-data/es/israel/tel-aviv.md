@@ -1,6 +1,6 @@
 ---
-title: 'Tel-Aviv - Israel'
-subtitle: 'Tel-Aviv - La Ciudad Blanca'
+title: 'Tel Aviv - Israel'
+subtitle: 'Tel Aviv - La Ciudad Blanca'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-tel-aviv.jpg'
@@ -14,5 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de sinfronteras visitamos Tel Aviv, la puerta de entrada a Israel también conocida como la ciudad blanca.
-Durante esta visita visitaremos el antiguo puerto de Jaffa, descubriremos ejemplos de arquitectura  bauhaus o de estilo internacional por la cual esta ciudad es tan famosa como también muchísimas lugares mas que hacen a Tel Aviv una ciudad vibrante ecléctica y cosmopolita.
+Tel Aviv es la puerta de entrada a Israel y una ciudad que nunca se detiene: playas, cafés, arte urbano y una vida nocturna que dura hasta el amanecer. La llaman la Ciudad Blanca por sus miles de edificios Bauhaus, un legado modernista reconocido por la UNESCO.
+
+En este episodio recorremos sus calles en busca de esa arquitectura, paseamos por el malecón y viajamos en el tiempo en el antiguo puerto de Jaffa, con sus callejuelas de piedra y su famoso mercado de pulgas lleno de antigüedades. Tradición y modernidad en una ciudad vibrante, ecléctica y cosmopolita.

@@ -1,6 +1,6 @@
 ---
-title: 'Yangon - Myanmar - Dia 2'
-subtitle: 'Segunda parte de la visita a Yangon'
+title: 'Yangón - Myanmar - Día 2'
+subtitle: 'Segunda parte de la visita a Yangón'
 country: 'Myanmar'
 region: 'Asia'
 image: 'portada-yangon-dia2.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Yangón es la ciudad más grande y antigua y capital de Myanmar ( Birmania) y la que más edificios coloniales alberga de todo el Sudeste Asiático. Su importancia histórica como puerto de comercio durante siglos, hizo de ella el hogar de un crisol de etnias y religiones por lo que hoy, en sus calles, se respira la tradición, la cultura y la modernidad. En este episodio conoceremos un poco mas la dura historia de este país como también nos subiremos y pasearemos en un tren a los alrededores de la ciudad de Yangon.
+Hoy todo brilla en oro. Visitamos la Pagoda Shwedagon, el lugar más sagrado e icónico de Myanmar, donde velas, flores y oraciones silenciosas rodean una estupa cubierta de oro que resplandece sobre toda la ciudad.
+
+Después conocemos a dos gigantes: un enorme Buda sentado y uno de los Budas reclinados más grandes del país. En el camino aprendemos más sobre la historia de Yangón, y terminamos el día en un edificio histórico con un legado arquitectónico británico único en Myanmar. Un día de fe, luz e historia.

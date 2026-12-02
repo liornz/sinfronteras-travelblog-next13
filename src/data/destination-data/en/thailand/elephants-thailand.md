@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: true
 ---
 
-Thailand, being the natural habitat of the elephant, has a culture closely linked to this animal, because apart from being part of the mythology and legends of the country, the elephant was used for many years for all kinds of physical work. In recent decades and due to the process of industrialization and loss of its natural habitat in the country, the use of the elephant gradually drifted towards tourism being currently one of the most important claims that Thailand has. As the subject is complicated, I leave you this video that will help you know where to see elephants in Thailand and recognize where you should not go or where you should try to go to enjoy an incredible day in contact with these fabulous animals and not contribute to any type of abuse animal.
+The elephant is a national symbol of Thailand, part of its myths and legends, and for centuries it was used for all kinds of hard work. When industry and the loss of its habitat changed the country, many elephants ended up working in tourism, and not always in a good way.
+
+In this episode I spend a day at an elephant sanctuary where rescued elephants live freely: we prepare their fruit, walk with them and watch them bathe in the river. I also share how to recognize the places you should avoid, so you can enjoy these wonderful animals without contributing to any kind of abuse.

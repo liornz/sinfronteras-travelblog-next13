@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Sukhothai es una joya de la arquitectura que fue declarada Patrimonio de la Humanidad por la UNESCO en 1991 y hace que cada año, sean miles los turistas que vayan a admirar sus ruinas y a conocer parte de la historia del país. 
+Sukhothai, cuyo nombre significa "el amanecer de la felicidad", fue la primera capital del reino de Siam, y sus ruinas son una verdadera joya de la arquitectura, declarada Patrimonio de la Humanidad por la UNESCO en 1991.
+
+Recorremos el parque histórico en bicicleta, entre estanques de lotos, antiguas estupas y serenas estatuas de Buda que vigilan la llanura desde hace más de siete siglos. La visitamos durante la pandemia, casi sin turistas, así que tuvimos las ruinas prácticamente para nosotros. El lugar perfecto para entender dónde comenzó la historia de Tailandia.

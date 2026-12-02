@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of SinFronteras we bid farewell to the Holy Land, visiting the ruins of ancient Beit Shean (Scythopolis) the port city of Haifa, Akko and admiring the natural beauty of the Rosh Hanikra caves.
+For our farewell to the Holy Land we travel north, where history and nature meet. We start among the columns and theater of Beit She'an, the ancient Roman city of Scythopolis, brought down by a great earthquake and rising again from the dust.
+
+Next comes Haifa, with its spectacular Baha'i Gardens cascading down Mount Carmel to the sea, and then the walled port of Akko, with its knights' halls, tunnels and lively market. We end at Rosh Hanikra, where a cable car takes us down to white grottoes carved by the Mediterranean in shades of blue. The perfect goodbye.

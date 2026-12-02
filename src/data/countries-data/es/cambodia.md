@@ -1,5 +1,5 @@
 ---
-name: 'Cambodia'
+name: 'Camboya'
 flag: 'flag.png'
 flagBlurDataURL: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAGCAYAAAD68A/GAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB2SURBVBhXY2TWW/ifgQjAWCiejKLwHzMzAyPDfwbGv/+gIhDA+IBBFa7wrYUOw29hfgaG//8YWN99ZhA+cQUqw8DAAqXB4K+fIwOLmxWEvfsYAwOSQsYiqNX/mZkY/prpMjABrQaBf3//MjCfugx3ApGeYWAAAAu5JK8h0rLRAAAAAElFTkSuQmCC'
 image: 'cambodia.jpg'

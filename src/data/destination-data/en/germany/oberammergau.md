@@ -1,6 +1,6 @@
 ---
-title: "Oberamergau - Bawaria - Germany"
-subtitle: "The Passion of Christ Play"
+title: 'Oberammergau - Bavaria - Germany'
+subtitle: 'The Passion of Christ Play'
 country: "Germany"
 region: "Europe"
 image: "portada-oberammergau.jpg"
@@ -11,4 +11,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Oberammergau - a visit to the most famous theatrical play in Europe known as the Passion of Christ, in the heart of Bavaria Germany.
+Tucked against the Bavarian Alps, the quiet village of Oberammergau keeps a promise made almost four hundred years ago. In 1633, with the plague at its doors, the villagers vowed to stage the Passion of Christ, and every ten years they have kept their word.
+
+In this episode we walk its painted streets and woodcarving workshops, and then take our seats for the 2022 Passion Play, the one even a pandemic could only postpone. Hundreds of locals step on stage to tell the story of the suffering, death and resurrection of Jesus. A village, a vow, and one of the most moving shows in Europe.

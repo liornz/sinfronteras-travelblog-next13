@@ -1,6 +1,6 @@
 ---
-title: 'La Valeta - Dia 1'
-subtitle: 'Malta - Un Paseo por la Historia'
+title: 'La Valeta - Día 1'
+subtitle: 'Malta - Un paseo por la historia'
 country: 'Malta'
 region: 'Europe'
 image: 'portada-valeta-dia1.jpg'
@@ -14,5 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de sinfronteras comenzamos nuestra travesía por la cálida isla de malta, más precisamente por su capital, La Valeta.
-En este primer episodio nos interiorisamo de su larga historia y de aquellos legendarios caballeros con armaduras pesadas y brillantes, como también comenzaremos a visitar algunos de los  lugares que no deben faltar en tu itinerario si visitas este increíble y cálido archipiélago.
+¡Buen día mundo, buen día viajeros! Hoy comenzamos nuestra travesía por Malta, un pequeño y soleado archipiélago en medio del Mediterráneo, empezando por su capital, La Valeta.
+
+En este primer episodio nos adentramos en la larga historia de la isla y conocemos a los legendarios Caballeros de San Juan, con sus brillantes armaduras y la ciudad fortaleza que levantaron tras el Gran Asedio. Paseamos por sus calles color miel, contemplamos el Gran Puerto y, por supuesto, probamos unos pastizzi calentitos. Estos son los lugares que no pueden faltar en tu itinerario.

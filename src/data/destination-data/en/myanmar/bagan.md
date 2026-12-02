@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: true
 ---
 
-Bagan, the former capital of several kingdoms of Burma, is world-renowned for its temples. It is located on the arid plateau of the country, next to the banks of the Irrawaddy River. Bagan was the former capital of the Pagan empire. The Mons were the first settlers. Burmese migrations subsequently arrived. But the time of greatest splendor of Myanmar (Burma) was not until the 11th to 14th centuries with King Anawrahta. During this period, nearly 4,000 temples and stupas were built. It is a truly unique place, which  is absolutely worth visiting, not only for its temples, but also for its people.
+Imagine a plain on the banks of the Irrawaddy River covered by thousands of temples as far as the eye can see. That is Bagan, ancient capital of the Pagan empire, where between the 11th and 13th centuries kings built more than 4,000 temples and stupas.
+
+In this episode we wander among its temples, climb them to watch the sunset, discover ancient paintings hidden inside, and live one of the most magical moments of my travels: a sunrise surrounded by hot air balloons. But Bagan is not only its temples, it is also its warm and smiling people. A place to spread your wings.

@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: true
 ---
 
-My Visit to the temples of Angkor, Cambodia
+Good day world, good day travelers! Today we wake up among the ruins of the Khmer Empire, a kingdom of stone that was left to the mercy of the jungle for centuries.
+
+From Siem Reap we hop on a tuk-tuk and lose ourselves in Angkor: the endless galleries of Angkor Wat, the giant smiling faces of the Bayon, and Ta Prohm, where tree roots swallow whole temples. Along the way we meet the kings who built it all and the legends hidden in its walls. Don't leave me alone, the adventure starts here.

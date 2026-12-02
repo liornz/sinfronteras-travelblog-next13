@@ -1,6 +1,6 @@
 ---
-title: 'Mar de la Galilea - Israel'
-subtitle: 'La Magia del Mar de la Galilea'
+title: 'Mar de Galilea - Israel'
+subtitle: 'La magia del Mar de Galilea'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-kineret.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de SinFronteras visitamos los lugares más sagrados a las orillas del Mar de la Galilea. Comenzamos visitando la ciudad de Nazaret, la cuna del cristianismo para luego descender desde lo más alto del el monte Arbel y visitar lugares icónicos a las orillas del Mar de la Galilea o Kineret.
+En el norte de Israel, entre colinas verdes y aguas tranquilas, se encuentran algunos de los lugares más sagrados del cristianismo. Comenzamos en Nazaret, la ciudad donde creció Jesús, y luego subimos al Monte Arbel para contemplar desde lo alto el Mar de Galilea, también llamado Kinéret.
+
+Desde allí bajamos a sus orillas: Magdala, Cafarnaúm, el Monte de las Bienaventuranzas, la iglesia que recuerda la multiplicación de los panes y los peces, y Yardenit, donde los peregrinos se bautizan en el río Jordán. Incluso cruzamos el lago en barco. Paz, fe y paisajes que se quedan contigo.

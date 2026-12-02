@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of SinFronteras, we visit the holiest places on the shores of the Sea of Galilee. We begin by visiting the city of Nazareth, the cradle of Christianity to then descend from the height of Mount Arbel to visit the iconic places on the shores of the Sea of Galilee also known as Kineret.
+In the north of Israel, among green hills and calm waters, lie some of the holiest places of Christianity. We begin in Nazareth, the town where Jesus grew up, and then climb Mount Arbel for a sweeping view over the Sea of Galilee, also known as the Kineret.
+
+From there we head down to its shores: Magdala, Capernaum, the Mount of the Beatitudes, the church that remembers the multiplication of the loaves and fishes, and Yardenit, where pilgrims are baptized in the Jordan River. We even sail across the lake by boat. Peace, faith and landscapes that will stay with you.

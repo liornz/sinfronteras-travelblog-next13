@@ -1,6 +1,6 @@
 ---
-title: "Oberamergau - Baviera - Alemania"
-subtitle: "La iconica Pasión de Cristo"
+title: 'Oberammergau - Baviera - Alemania'
+subtitle: 'La icónica Pasión de Cristo'
 country: "Germany"
 region: "Europe"
 image: "portada-oberammergau.jpg"
@@ -11,4 +11,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Oberammergau - una visita a la obra teatral más famosa de Europa y el mundo entero, conosida como la Pasión de Cristo, en el corazón de Baviera, Alemania.
+Al pie de los Alpes bávaros, el tranquilo pueblo de Oberammergau cumple una promesa hecha hace casi cuatrocientos años. En 1633, con la peste a sus puertas, sus habitantes juraron representar la Pasión de Cristo, y cada diez años cumplen su palabra.
+
+En este episodio recorremos sus calles de casas pintadas y sus talleres de tallado en madera, y luego tomamos asiento para la Pasión de 2022, la que ni siquiera una pandemia pudo más que aplazar. Cientos de vecinos suben al escenario para contar el sufrimiento, la muerte y la resurrección de Jesús. Un pueblo, una promesa y uno de los espectáculos más conmovedores de Europa.

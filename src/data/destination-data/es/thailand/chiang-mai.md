@@ -1,5 +1,5 @@
 ---
-title: 'Chiang-Mai - Tailandia'
+title: 'Chiang Mai - Tailandia'
 subtitle: 'La rosa del norte de Tailandia'
 country: 'Tailandia'
 region: 'Asia'
@@ -11,4 +11,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Chiang Mai, situada a unos 700km al norte de Bangkok, es una de las ciudades más visitadas de Tailandia. Naturaleza, fauna, templos budistas, comida callejera, mercadillos y un ambiente relajado y agradable para los turistas son algunos de sus principales atractivos que ofrece esta fascinante y mágica ciudad.
+A unos 700 kilómetros al norte de Bangkok, rodeada de montañas y arrozales, se encuentra Chiang Mai, la Rosa del Norte. Es una de las ciudades más visitadas de Tailandia y también una de las más relajadas.
+
+En este episodio paseamos entre templos dorados y muros llenos de arte urbano, exploramos sus mercados y su comida callejera, y salimos al campo verde que rodea la ciudad. La visitamos durante la pandemia, así que pudimos ver Chiang Mai tranquila y casi vacía, un momento raro y especial. Paz, naturaleza y espiritualidad en una ciudad mágica.

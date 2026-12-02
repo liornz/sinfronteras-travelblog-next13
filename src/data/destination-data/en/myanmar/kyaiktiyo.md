@@ -1,6 +1,6 @@
 ---
 title: 'Kyaiktiyo - Myanmar'
-subtitle: 'The famous Golden-Rock'
+subtitle: 'The famous Golden Rock'
 country: 'Myanmar'
 region: 'Asia'
 image: 'portada-kyaiktiyo.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Located 200 km from Yangon at 100 meters above sea level, on the edge of a cliff is the Kyaiktiyo Pagoda, popularly known as the Golden Rock. Kyaiktiyo's golden rock blends green landscapes, privileged views of southern Myanmar, mysticism and religion engulfed by the nines and one and an Ancient Legend.
+On the edge of a cliff in the green mountains of southern Myanmar, a huge boulder covered in gold seems to defy gravity. This is Kyaiktiyo, the Golden Rock, one of the most sacred pilgrimage sites in the country.
+
+Legend says it keeps its balance thanks to a single hair of the Buddha hidden in the small pagoda on top. We join the pilgrims on the bumpy ride up the mountain, watch them cover the rock in gold leaf, and enjoy breathtaking views from above the clouds. Mysticism, faith and an ancient legend in one unforgettable place.

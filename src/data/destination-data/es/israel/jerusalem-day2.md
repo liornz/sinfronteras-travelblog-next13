@@ -1,6 +1,6 @@
 ---
-title: 'Jerusalen - Israel - Dia 2'
-subtitle: 'Jerusalen y Sus Tesoros Culturales'
+title: 'Jerusalén - Israel - Día 2'
+subtitle: 'Jerusalén y sus tesoros culturales'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-jerusalen-dia2.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de Sinfronteras pasearemos por las antiguas murallas de defensa de la ciudad vieja de Jerusalén para llegar así a la conosida puerta de los leones y desde alli caminar la famosa vía dolorosa para culminar nuestro recorrido del día en el icónico Iglesia de Santo Sepulcro.
+Hoy recorremos Jerusalén como lo han hecho los peregrinos durante dos mil años. Empezamos sobre las imponentes murallas que Solimán el Magnífico levantó alrededor de la Ciudad Vieja, con vistas a sus cúpulas y tejados.
+
+Entramos por la Puerta de los Leones y seguimos la Vía Dolorosa, estación por estación, el camino que recorrió Jesús hasta la cruz. Terminamos el día en la Iglesia del Santo Sepulcro, un lugar compartido por varias comunidades cristianas, donde el Gólgota y la tumba vacía se encuentran bajo un mismo techo. Velas, mosaicos y siglos de fe en cada rincón.

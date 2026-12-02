@@ -1,6 +1,6 @@
 ---
 title: 'Valletta - Day 3'
-subtitle: 'Malta - the Land of Knights and Castles'
+subtitle: 'Malta - The Land of Knights and Bastions'
 country: 'Malta'
 region: 'Europe'
 image: 'portada-valeta-dia3.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of SinFronteras we conclude our tour of the city of Valletta, visiting iconic places of this city as the historic Manuel Theater one of the oldest in Europe. We will enjoy the best views from the balconies of the Barrakka Gardens, then head to Fort San Elmo and across the bay to visit the famous Three Cities.
+We say goodbye to Valletta by visiting some of its most iconic places. First the Manoel Theatre, one of the oldest working theaters in Europe, and then the Barrakka Gardens, whose balconies offer the best views over the Grand Harbour.
+
+From there we head to Fort Saint Elmo, guardian of the city, and then take the ferry across the bay to discover the famous Three Cities, the old home of the knights before Valletta was born. Bastions, sea and centuries of history to close our visit to this unforgettable capital.

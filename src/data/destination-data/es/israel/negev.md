@@ -1,6 +1,6 @@
 ---
-title: 'Desierto del Negev - Israel'
-subtitle: 'Las Maravillas del Desierto del Negev'
+title: 'Desierto del Néguev - Israel'
+subtitle: 'Las maravillas del desierto del Néguev'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-negev.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de SinFronteras visitamos el maravilloso desierto del Negev la antigua Fortaleza de Masada un oasis en el medio del desierto y nos sumergimos en en las aguas saladas de una maravilla natural única en el mundo el icónico mar muerto.
+Más de la mitad de Israel es desierto, y hoy salimos a descubrirlo. Madrugamos para ver el amanecer desde Masada, la fortaleza sobre un acantilado donde los rebeldes judíos resistieron hasta el final frente al Imperio romano.
+
+Después encontramos una sorpresa inesperada en medio de las colinas áridas: un oasis lleno de vida, con cascadas y pozas verdes. Y para cerrar el día, el baño más extraño de mi vida, flotando sin esfuerzo en las aguas saladas del Mar Muerto, el punto más bajo de la Tierra y una maravilla natural que necesita nuestro cuidado. Sol, historia y pura aventura.

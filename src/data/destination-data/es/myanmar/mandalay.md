@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Mi visita a Mandalay, Myanmar
+¡Buen día mundo, buen día viajeros! Mandalay fue la última capital real de Birmania, una ciudad nacida de una antigua profecía budista.
+
+Subimos a la colina de Mandalay para contemplar un mar de estupas doradas, rodeamos el foso y las murallas del palacio real y visitamos tranquilos monasterios tallados en teca. Cruzamos un viaducto de vértigo en tren, navegamos por el río y terminamos el día en U Bein, el puente de teca más largo del mundo, mientras el sol se pone sobre el agua. No me dejen solo, aquí comienza nuestro recorrido por Mandalay.

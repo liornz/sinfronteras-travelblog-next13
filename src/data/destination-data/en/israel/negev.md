@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of SinFronteras we visit the marvellous Negev Desert the ancient Masada Fortress, an oasis in the middle of the desert and plunge into the salty waters of a unique natural wonder in the world the iconic Dead Sea.
+More than half of Israel is desert, and today we set out to discover it. We wake up early to watch the sunrise from Masada, the fortress on a cliff where Jewish rebels made their last stand against the Roman Empire.
+
+Then we find an unexpected surprise in the middle of the dry hills: an oasis full of life, with waterfalls and green pools. And to end the day, the most unusual swim of my life, floating effortlessly in the salty waters of the Dead Sea, the lowest place on Earth and a natural wonder that needs our care. Sun, history and pure adventure.

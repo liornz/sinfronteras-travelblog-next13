@@ -1,6 +1,6 @@
 ---
-title: 'Yangon - Myanmar - Dia 1'
-subtitle: 'Primer parte de la visita a Yangon'
+title: 'Yangón - Myanmar - Día 1'
+subtitle: 'Primera parte de la visita a Yangón'
 country: 'Myanmar'
 region: 'Asia'
 image: 'portada-yangon-dia1.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Yangón es la ciudad más grande y antigua y capital de Myanmar ( Birmania) y la que más edificios coloniales alberga de todo el Sudeste Asiático. Su importancia histórica como puerto de comercio durante siglos, hizo de ella el hogar de un crisol de etnias y religiones por lo que hoy, en sus calles, se respira la tradición, la cultura y la modernidad. En este episodio conoceremos un poco mas la dura historia de este país como también nos subiremos y pasearemos en un tren a los alrededores de la ciudad de Yangon.
+Yangón es la ciudad más grande de Myanmar y la que más edificios coloniales conserva de todo el Sudeste Asiático. Durante siglos fue un gran puerto comercial, hogar de un crisol de pueblos y religiones, y hoy en sus calles conviven la tradición y la modernidad.
+
+Comenzamos nuestra visita conociendo un poco de la historia del país, nos perdemos en sus coloridos mercados, admiramos el legado arquitectónico de la época británica y visitamos dos de las pagodas más queridas de la ciudad. El primer día perfecto para enamorarse de Myanmar.

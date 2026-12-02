@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Yangon is the largest and oldest city and capital of Myanmar (Burma) and the one with the most colonial buildings in all of Southeast Asia. Its historical importance as a port of commerce for centuries, made it home to a melting pot of ethnicities and religions so today, in its streets, tradition, culture and modernity are breathed. In this episode we will learn a little more about the harsh history of this country as we will also get on and walk on a train around the city of Yangon.
+Today is all about gold. We visit the Shwedagon Pagoda, the most sacred and iconic place in Myanmar, where candles, flowers and quiet prayers surround a stupa covered in gold that shines over the whole city.
+
+Then we meet two giants: an enormous seated Buddha and one of the largest reclining Buddhas in the country. Along the way we learn more about the history of Yangon, and we end the day at a historic building with an architectural legacy from the British era that is unique in Myanmar. A day of faith, light and history.

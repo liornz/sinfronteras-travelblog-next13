@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Localizada a 200 km de Mandalay en pleno corazón del Estado Shan, se encuentra la pequeña población de Hsipaw. Rodeada de montañas y pequeñas aldeas, Hsipaw es famosa entre la comunidad viajera que visita Myanmar por ser un lugar alternativo para hacer senderismo y por su simpleza su naturaleza y una autenticidad única en Myanmar.
+A unos 200 kilómetros de Mandalay, en pleno corazón del Estado Shan, se encuentra el pequeño pueblo de Hsipaw. Rodeado de montañas, ríos y pequeñas aldeas, es uno de los favoritos de los viajeros que buscan senderismo y un ritmo más tranquilo.
+
+En este episodio caminamos entre arrozales y bosques de teca, visitamos monasterios y monjas budistas, y descubrimos cómo el tofu, los fideos y el té verde se siguen haciendo a mano, igual que hace generaciones. Hsipaw es sencillez, naturaleza y autenticidad, una travesía entre el pasado y el presente de Myanmar que no vas a olvidar.

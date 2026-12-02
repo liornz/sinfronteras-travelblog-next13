@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Ayutthaya y sus ruinas es una de las visitas obligadas para aquellos que quieran viajar a Tailandia, conocer y admirar la historia del país y disfrutar sus yacimientos arqueológicos. Situada a poco más de 70 km de Bangkok es una visita ideal para hacerla en un solo día o como parada en tu ruta hacia el norte de Tailandia.
+A poco más de 70 kilómetros de Bangkok se encuentran las ruinas de Ayutthaya, capital del reino de Siam durante más de cuatro siglos y hoy Patrimonio de la Humanidad por la UNESCO. Es la excursión perfecta desde Bangkok o una parada en tu ruta hacia el norte.
+
+La recorremos en bicicleta y en tuk-tuk entre templos y estupas, encontramos la famosa cabeza de Buda atrapada entre las raíces de un árbol en Wat Mahathat, subimos a Wat Ratchaburana y visitamos el gigantesco Buda reclinado de Wat Lokayasutharam. Terminamos el día junto al río con un atardecer dorado. Historia, misterio y magia.

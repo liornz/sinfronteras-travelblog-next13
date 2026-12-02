@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-My Visit to Mandalay, Myanmar
+Good day world, good day travelers! Mandalay was the last royal capital of Burma, a city born from an ancient Buddhist prophecy.
+
+We climb Mandalay Hill for sweeping views over a sea of golden stupas, walk around the moat and walls of the royal palace, and visit quiet monasteries carved in teak. We ride a train across a dizzying viaduct, sail on the river and end the day on U Bein, the longest teak bridge in the world, as the sun sets over the water. Don't leave me alone, our journey through Mandalay starts here.

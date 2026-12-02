@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Since long before I arrived in this country many people had mentioned to me a small village on the banks of the Salween River. A place which is wrapped by infinite rice paddy mountains and temples within natural caves. A place so pure that it would steal my heart just by setting foot in that place. That place is Hpa-An.
+Long before I arrived in Myanmar, many travelers had told me about a small town on the banks of the Salween River. A place surrounded by limestone mountains and infinite rice paddies, with temples hidden inside natural caves.
+
+They also told me it was a pure place, but no one warned me that it would steal my heart the moment I set foot there. In this episode we explore caves full of Buddhas, walk among green fields where time moves slowly, and discover the simple and authentic life of its people. That place is Hpa-An.

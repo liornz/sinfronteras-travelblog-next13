@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of Sin Fronteras, we begin our tour of the Old City of Jerusalem. We will walk through the magical and colorful streets of the Muslim Quarter entering the famous Damascus Gate to reach the iconic Golden Dome.
+Few cities carry as much history in so little space as the Old City of Jerusalem. Here three faiths share the same stones, and every alley seems to whisper a different story.
+
+We begin our journey by crossing the famous Damascus Gate and diving into the Muslim Quarter: spices, colors, voices and a maze of lanes that has barely changed in centuries. Step by step we make our way up to one of the most iconic sights on Earth, the golden Dome of the Rock. Day one in the Holy Land, and the magic has already begun.

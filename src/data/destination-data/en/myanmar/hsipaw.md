@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Located 200 km from Mandalay in the heart of Shan State, is the small town of Hsipaw. Surrounded by mountains and small villages, Hsipaw is famous among the traveling community for being a place for hiking. It is also known for its nature and unique simplicity and authenticity.
+About 200 kilometers from Mandalay, in the heart of Shan State, lies the small town of Hsipaw. Surrounded by mountains, rivers and little villages, it is a favorite among travelers looking for trekking and a slower pace.
+
+In this episode we walk through rice paddies and teak forests, visit monasteries and Buddhist nuns, and discover how tofu, noodles and green tea are still made by hand, just like generations ago. Hsipaw is simplicity, nature and authenticity, a journey between the past and the present of Myanmar that you will not forget.

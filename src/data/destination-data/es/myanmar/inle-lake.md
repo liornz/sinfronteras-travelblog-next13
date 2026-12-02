@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-El lago Inle es un lago de agua dulce situado en las montañas del Estado Shan, al este de Myanmar. Con una superficie estimada de 116 km² y 100 km de largo, es el segundo lago im Myanmar en extensión y uno de los más altos. Situado a 884 metros sobre el nivel del mar del país, constituyendo uno de sus principales destinos turísticos. El lago Inle es el lugar perfecto donde se refleja la autenticidad del país. Como tal, es una extensión fluvial y fuente de vida para el pueblo Intha que viven a orillas del lago . Las riquezas de sus aguas han hecho que la zona sea habitada desde hace varios miles de años y que todavía su ecosistema siga manteniendo la importancia del lugar .En el Lago Inle uno puede observar un crisol de grupos étnicos que reflejan la variedad de pueblos y culturas que habitan en Myanmar.
+En lo alto de las montañas del Estado Shan, a casi 900 metros sobre el nivel del mar, se encuentra el Lago Inle, una de las joyas de Myanmar. Sus aguas son la fuente de vida del pueblo intha, que desde hace siglos vive en sus orillas y en aldeas sobre pilotes.
+
+Cruzamos el lago en barca para ver a sus famosos pescadores, que reman con una pierna mientras manejan sus redes, visitamos jardines y mercados flotantes y descubrimos talleres donde se fabrican sombrillas de papel a mano. Pagodas, culturas ancestrales y un atardecer sobre el agua que nunca olvidaré.

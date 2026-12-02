@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: true
 ---
 
-MTailandia, al ser hábitat natural del elefante, tiene una cultura muy ligada a este animal, pues aparte de formar parte de la mitología y leyendas del país, el elefante fue empleado durante muchos años para todo tipo de trabajos físicos. En las últimas décadas y debido al proceso de industrialización y pérdida de su hábitat natural en el país, el uso del elefante poco a poco se fue derivando hacia el turismo siendo actualmente uno de los reclamos más importantes que tiene Tailandia. Como el tema es complicado les dejo este video que te ayudara a saber donde ver elefantes en Tailandia y reconocer donde no debes ir o donde debes intentar ir para disfrutar de un día increíble en contacto con estos fabulosos animales y no contribuir a ningún tipo de maltrato animal.
+El elefante es un símbolo nacional de Tailandia, parte de sus mitos y leyendas, y durante siglos fue utilizado para todo tipo de trabajos pesados. Cuando la industrialización y la pérdida de su hábitat cambiaron el país, muchos elefantes terminaron trabajando en el turismo, y no siempre de buena manera.
+
+En este episodio paso un día en un santuario donde viven libres elefantes rescatados: preparamos su fruta, caminamos con ellos y los vemos bañarse en el río. También te cuento cómo reconocer los lugares que debes evitar, para que puedas disfrutar de estos maravillosos animales sin contribuir a ningún tipo de maltrato.

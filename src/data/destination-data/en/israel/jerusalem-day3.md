@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of Without Boundaries we will continue our journey in the city of Jerusalem visiting the Wailing Wall, Mount Olives and the Golden Gate.
+On our last day in Jerusalem we head to the most sacred place for the Jewish people, the Western Wall, where prayers are written on little notes and tucked between ancient stones.
+
+Then we climb the Mount of Olives for the most breathtaking view of the city, with the golden dome shining over the Old City. On the way down we stop at the Garden of Gethsemane and the Church of All Nations, and we end the day in front of the mysterious Golden Gate, sealed for centuries and wrapped in prophecy. A goodbye to Jerusalem full of history and emotion.

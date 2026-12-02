@@ -1,6 +1,6 @@
 ---
 title: 'Bangkok - Tailandia'
-subtitle: 'Discubriendo Bangkok y sus tesoros culturales'
+subtitle: 'Descubriendo Bangkok y sus tesoros culturales'
 country: 'Tailandia'
 region: 'Asia'
 image: 'portada-bangkok.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Bangkok es una ciudad increíble, la capital de Tailandia que mezcla tradición con modernidad. En tailandés Bangkok significa «La ciudad de los ángeles» y es sin duda una de las mejores capitales del sudeste asiático. Hay mucho que ver en Bangkok, ya sea de turismo con templos y palacios, para comprar o ver sus mercados, pasear por sus parques, subir multitud de transporte ya se por tierra o agua o comer en los puestos callejeros de Bangkok. Además es uno de los puntos más importantes para los mochileros y punto de partida para muchísimas personas que bien entra por primera vez al sudeste asiático o bien pasan unos días en Bangkok antes de volar a otro de los maravillosos países de Asia.
+Bangkok, la Ciudad de los Ángeles, es la mezcla perfecta de tradición y modernidad y, para muchos viajeros, la puerta de entrada al Sudeste Asiático.
+
+En este episodio visitamos el Gran Palacio y el Buda de Esmeralda, el gigantesco Buda reclinado de Wat Pho y las torres de Wat Arun junto al río. Navegamos por el río Chao Phraya y sus canales, exploramos mercados flotantes y el mercado por el que pasa un tren entre los puestos y, por supuesto, probamos su comida callejera. Bangkok es caos, color y sabor, y te conquistará desde el primer día.

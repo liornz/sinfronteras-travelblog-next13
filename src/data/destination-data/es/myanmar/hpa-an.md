@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Desde mucho antes de llegar a este país mucha gente me había mencionado un pequeño pueblo a las orillas del río Salween, un lugar el cual esta envuelto por montañas arrozales infinitos y templos dentro de cuevas naturales. Un lugar tan puro que no savia que robaría mi Corazón tan solo con poner un pie en el ese lugar ese lugar es conocido como Hpa-An.
+Mucho antes de llegar a Myanmar, muchos viajeros me habían hablado de un pequeño pueblo a orillas del río Salween. Un lugar rodeado de montañas de roca caliza y arrozales infinitos, con templos escondidos dentro de cuevas naturales.
+
+También me dijeron que era un lugar puro, pero nadie me advirtió que me robaría el corazón en cuanto pusiera un pie allí. En este episodio exploramos cuevas llenas de budas, caminamos entre campos verdes donde el tiempo pasa despacio y descubrimos la vida sencilla y auténtica de su gente. Ese lugar es Hpa-An.

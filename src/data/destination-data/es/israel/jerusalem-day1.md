@@ -1,6 +1,6 @@
 ---
-title: 'Jerusalen - Israel - Dia 1'
-subtitle: 'Jerusalen - Tierra Santa'
+title: 'Jerusalén - Israel - Día 1'
+subtitle: 'Jerusalén - Tierra Santa'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-jerusalen-dia1.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de Sinfronteras comensamos nuestro recorrido por la ciudad vieja de jerusalen. Recorreremos las mágicas y coloridas calles del barrio musulmán entrando por la famosa puerta de damasco para así llegar a la icónica cúpula dorada. 
+Pocas ciudades guardan tanta historia en tan poco espacio como la Ciudad Vieja de Jerusalén. Aquí tres religiones comparten las mismas piedras, y cada callejón parece susurrar una historia distinta.
+
+Comenzamos nuestro recorrido cruzando la famosa Puerta de Damasco y sumergiéndonos en el barrio musulmán: especias, colores, voces y un laberinto de callejuelas que casi no ha cambiado en siglos. Paso a paso subimos hasta una de las imágenes más icónicas del mundo, la Cúpula dorada de la Roca. Primer día en Tierra Santa, y la magia ya comenzó.

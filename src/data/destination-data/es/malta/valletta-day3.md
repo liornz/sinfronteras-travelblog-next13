@@ -1,6 +1,6 @@
 ---
-title: 'La Valeta - Dia 3'
-subtitle: 'Malta - Tierra de Caballeros y Bastiones'
+title: 'La Valeta - Día 3'
+subtitle: 'Malta - Tierra de caballeros y bastiones'
 country: 'Malta'
 region: 'Europe'
 image: 'portada-valeta-dia3.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de SinFronteras nos despedimos de la Valeta para seguir camino en este maravilloso archipielago visitando lugares icónicos de esta ciudad como ser el  histórico teatro Manuel, uno de los más antiguos de Europa ,apreciaremos las mejores vistas desde los balcones de los jardines de las barracas para luego dirigirnos al fuerte  San Elmo y cruzar la bahía para visitar las famosas tres ciudades.
+Nos despedimos de La Valeta visitando algunos de sus lugares más icónicos. Primero el Teatro Manoel, uno de los teatros en funcionamiento más antiguos de Europa, y luego los Jardines de la Barrakka, cuyos balcones ofrecen las mejores vistas del Gran Puerto.
+
+Desde allí vamos al Fuerte San Telmo, guardián de la ciudad, y tomamos el ferry para cruzar la bahía y descubrir las famosas Tres Ciudades, el antiguo hogar de los caballeros antes de que naciera La Valeta. Bastiones, mar y siglos de historia para cerrar nuestra visita a esta capital inolvidable.

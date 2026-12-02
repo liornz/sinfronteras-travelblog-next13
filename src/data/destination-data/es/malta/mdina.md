@@ -1,6 +1,6 @@
 ---
-title: "Mdina"
-subtitle: "Mdina - La Ciudad del Silencio"
+title: 'Mdina'
+subtitle: 'Mdina - La ciudad del silencio'
 country: "Malta"
 region: "Europe"
 image: "portada-mdina.jpg"
@@ -11,4 +11,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de Sin Fronteras visitamos la ciudad de Mdina situada en el centro-oeste de Malta, conocida también como La ciudad del Silencio. Es una de las más espectaculares de Malta; ofrece numerosos sitios para visitar y encantadoras calles que conservan el estilo medieval.
+En lo alto de una colina en el corazón de Malta se alza Mdina, la antigua capital de la isla, conocida como la Ciudad del Silencio. En cuanto cruzas su puerta, el ruido del mundo desaparece.
+
+Recorremos calles medievales estrechas, palacios barrocos y plazas tranquilas donde el tiempo parece detenido, visitamos su catedral y sus museos, y subimos a las murallas para disfrutar de una de las mejores vistas de toda la isla. Caballeros, nobles y leyendas han pisado estas mismas piedras durante siglos. Una ciudad pequeña y mágica que no te puedes perder si vienes a Malta.

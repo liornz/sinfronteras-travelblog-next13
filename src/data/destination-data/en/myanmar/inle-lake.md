@@ -1,6 +1,6 @@
 ---
 title: 'Inle Lake - Myanmar'
-subtitle: 'A place within gardens and ancestral cultures'
+subtitle: 'A place among gardens and ancestral cultures'
 country: 'Myanmar'
 region: 'Asia'
 image: 'portada-lago-inle.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Lake Inle is a freshwater lake located in the mountains of Shan State in east Myanmar. With an estimated area of 116 km² it is the second largest lake in Myanmar and one of the highest, located 884 meters above sea level. It is one of the country's main tourist destinations. Lake Inle is the perfect place where the authenticity of the country is reflected. As such, it is a river extension and source of life for the Intha people who live on the shores of the lake. The riches of its waters have made the area inhabited for several thousand years and that its ecosystem still maintains the importance of the place. On Lake Inle one can observe a melting pot of ethnic groups that reflect the variety of peoples and cultures that inhabit Myanmar.
+High in the mountains of Shan State, almost 900 meters above sea level, lies Inle Lake, one of the jewels of Myanmar. Its waters are the source of life for the Intha people, who have lived on its shores and in villages on stilts for centuries.
+
+We cross the lake by boat to watch its famous fishermen, who row with one leg while handling their nets, visit floating gardens and markets, and discover workshops where paper parasols are made by hand. Pagodas, ancestral cultures and a sunset over the water that I will never forget.

@@ -1,6 +1,6 @@
 ---
-title: 'La Valeta - Dia 2'
-subtitle: 'Malta - y sus Tesoros Culturales'
+title: 'La Valeta - Día 2'
+subtitle: 'Malta y sus tesoros culturales'
 country: 'Malta'
 region: 'Europe'
 image: 'portada-valeta-dia2.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de sinfronteras continuamos nuestro recorrido por la capital maltesa de la Valeta. Como toda ciudad posee su sello de identidad. Descubriremos algunos de ellos que hacen a esta ciudad sea tan atractiva al turismo. Visitando la espectacular catedral de San Juan, conosiendo la histórica arquitectura de sus muy peculiares balcones y admirando algunos de los puntos claves que no debes perderte si visitas esta tan cálida isla.
+Toda ciudad tiene su sello de identidad, y La Valeta tiene muchos. Hoy continuamos nuestro recorrido por la capital maltesa en busca de los tesoros que la hacen tan especial.
+
+Entramos en la Concatedral de San Juan, uno de los interiores más deslumbrantes de Europa, cubierto de oro, mármol y obras de arte. De vuelta en la calle nos enamoramos de sus famosos balcones de madera de colores, nos detenemos en la Fuente del Tritón y caminamos por las calles que un día gobernaron los caballeros. Cultura, historia y luz mediterránea en cada rincón de esta cálida isla.

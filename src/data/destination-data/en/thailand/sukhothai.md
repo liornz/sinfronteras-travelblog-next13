@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Sukhothai is a jewel of architecture that was declared a World Heritage Site by UNESCO in 1991 and makes every year thousands of tourists who will admire its ruins and get to know part of the country's history.
+Sukhothai, whose name means "the dawn of happiness", was the first capital of the kingdom of Siam, and its ruins are a true jewel of architecture, declared a UNESCO World Heritage Site in 1991.
+
+We explore the historical park by bicycle, among lotus ponds, ancient stupas and serene Buddha statues that have watched over the plain for more than seven centuries. We visited during the pandemic, with almost no tourists around, so we had the ruins practically to ourselves. A perfect place to understand where the history of Thailand began.

@@ -1,6 +1,6 @@
 ---
-title: 'Angkor - Cambodia'
-subtitle: 'Descubriendo los tesoros del imperio jemer'
+title: 'Angkor - Camboya'
+subtitle: 'Descubriendo los tesoros del Imperio jemer'
 country: 'Cambodia'
 region: 'Asia'
 image: 'portada-angkor.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: true
 ---
 
-Mi visita a los templos de Angkor, Cambodia
+¡Buen día mundo, buen día viajeros! Hoy despertamos entre las ruinas del Imperio jemer, un reino de piedra que quedó a merced de la selva durante siglos.
+
+Desde Siem Reap nos subimos a un tuk-tuk y nos perdemos en Angkor: las galerías infinitas de Angkor Wat, los enormes rostros sonrientes del Bayón y Ta Prohm, donde las raíces de los árboles abrazan templos enteros. En el camino conocemos a los reyes que lo construyeron todo y las leyendas escondidas en sus muros. No me dejen solo, aquí comienza la aventura.

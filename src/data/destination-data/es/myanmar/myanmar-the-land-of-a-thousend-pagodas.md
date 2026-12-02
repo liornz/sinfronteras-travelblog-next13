@@ -13,4 +13,7 @@ location: {
 zoom: 4
 isFeatured: false
 ---
-Tras 50 años de dictadura militar Myanmar se encuentra en pleno proceso democrático. Se trata de una antigua colonia británica de Birmania situada en la península de Indochina y se abre al mundo para mostrar sus incomparables tesoros. Esta Ha sido uno de los últimos rincones del planeta en abrirse a los viajeros, por eso conserva intacta su autenticidad. Algo que la ha convertido en un destino único En 1988 el país recuperó su nombre original, Myanmar y nombró Naypyidaw su capital, sin embargo, es en Yangon donde encontramos la esencia del pueblo birmano, rodeado de templos y espiritualidad.
+
+Durante décadas, Myanmar, la antigua Birmania, fue uno de los últimos rincones del planeta en abrirse a los viajeros, y precisamente por eso ha conservado intacta su autenticidad.
+
+Este corto es mi invitación al país de las mil pagodas: las estupas doradas de Yangón, los templos infinitos de Bagan, la ciudad real de Mandalay y el mundo flotante del Lago Inle. Una tierra de espiritualidad, sonrisas y tradiciones que siguen vivas en cada rincón. No me dejen solo y acompáñenme a recorrer este maravilloso mundo sin fronteras.

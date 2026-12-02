@@ -1,6 +1,6 @@
 ---
-title: 'Jerusalen - Israel - Dia 3'
-subtitle: 'Jerusalem - Historia y Tradicion'
+title: 'Jerusalén - Israel - Día 3'
+subtitle: 'Jerusalén - Historia y tradición'
 country: 'Israel'
 region: 'Meadle East'
 image: 'portada-jerusalen-dia3.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Hoy en sinfronteras travel blog nos despedimos de jerusalen para seguir camino visitando el iconico muro de los lamentos monte de los olivos y la historica puerta dorada suscrivete y únete a la aventura 
+En nuestro último día en Jerusalén visitamos el lugar más sagrado para el pueblo judío, el Muro de los Lamentos, donde las oraciones se escriben en pequeños papeles y se colocan entre piedras milenarias.
+
+Luego subimos al Monte de los Olivos para disfrutar de la vista más impresionante de la ciudad, con la cúpula dorada brillando sobre la Ciudad Vieja. En la bajada nos detenemos en el Huerto de Getsemaní y la Iglesia de Todas las Naciones, y terminamos frente a la misteriosa Puerta Dorada, sellada durante siglos y envuelta en profecías. Una despedida de Jerusalén llena de historia y emoción.

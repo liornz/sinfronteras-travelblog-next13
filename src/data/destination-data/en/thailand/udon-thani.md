@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-The Red Lotus Sea is a natural wonder found in the northeast of Udon Thani Province. Located about 50 km from the city this immense freshwater lagoon offers one of the most magical prints that can be contemplated, the flowering of millions of lotus flowers that sift the water as if it were a natural carpet, with colors ranging from deep red to pink giving it that symbolism so typical of Buddhism that considers the lotus flower as the flower of the resurrection for its ease of emerging from the waters.
+In the northeast of Thailand, about 50 kilometers from the city of Udon Thani, there is a natural wonder few travelers know about: the Red Lotus Sea, a huge freshwater lake that blooms with millions of pink lotus flowers.
+
+We wake up before dawn and set out by boat to watch the lake turn into a carpet of color, from deep red to soft pink, as the sun rises. In Buddhism the lotus is a symbol of purity and rebirth, because it rises clean from the water, and here you will understand why. One of the most magical sights of my journeys.

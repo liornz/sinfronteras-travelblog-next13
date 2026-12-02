@@ -1,6 +1,6 @@
 ---
-title: 'Tel-Aviv - Israel'
-subtitle: 'Tel-Aviv - The White City'
+title: 'Tel Aviv - Israel'
+subtitle: 'Tel Aviv - The White City'
 country: 'Israel'
 region: 'Middle East'
 image: 'portada-tel-aviv.jpg'
@@ -14,5 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode we visit Tel Aviv, the gateway to Israel, aka the White City.
-During this visit we will see the old port of Jaffa, we will discover examples of Bauhaus architecture or international style for which this city is famous as well as many other places that make Tel Aviv a vibrant and cosmopolitan city.
+Tel Aviv is the gateway to Israel and a city that never stops: beaches, cafés, street art and a nightlife that runs until dawn. They call it the White City because of its thousands of Bauhaus buildings, a modernist heritage recognized by UNESCO.
+
+In this episode we stroll its streets looking for that architecture, walk along the beach promenade and travel back in time in the old port of Jaffa, with its stone alleys and its famous flea market full of antiques. Tradition and modernity, all in one vibrant, eclectic and cosmopolitan city.

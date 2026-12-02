@@ -1,5 +1,5 @@
 ---
-title: 'Myanmar - the land of a thousend pagodas'
+title: 'Myanmar - the land of a thousand pagodas'
 subtitle: 'A short visual introduction'
 country: 'Myanmar'
 region: 'Asia'
@@ -14,5 +14,6 @@ zoom: 4
 isFeatured: false
 ---
 
+For decades Myanmar, the former Burma, was one of the last corners of the planet to open up to travelers, and that is exactly why it has kept its authenticity intact.
 
-After 50 years of military dictatorship Myanmar is in the midst of democratic process. It is an ancient British colony of Burma located on the Indochina peninsula and opens up to the world to show its incomparable treasures. This has been one of the last corners of the planet to open up to travelers, so it retains intact its authenticity. Something that has made it a unique destination In 1988 the country regained its original name, Myanmar and named Naypyidaw its capital, however, it is in Yangon that we find the essence of the Burmese people, surrounded by temples and spirituality.
+This short film is my invitation to the country of a thousand pagodas: the golden stupas of Yangon, the endless temples of Bagan, the royal city of Mandalay and the floating world of Inle Lake. A land of spirituality, smiles and traditions that live on in every corner. Don't leave me alone, and come with me through this wonderful world without borders.

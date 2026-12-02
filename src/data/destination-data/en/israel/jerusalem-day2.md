@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of Without Boundaries we will walk through the ancient walls of the Old City of Jerusalem to reach the well-known Lions' Gate and from there walk the famous Via Dolorosa to culminate our journey of the day in The iconic Church of the Holy Sepulchre.
+Today we walk Jerusalem the way pilgrims have for two thousand years. We start on top of the mighty walls that Suleiman the Magnificent built around the Old City, enjoying views over its domes and rooftops.
+
+We enter through the Lions' Gate and follow the Via Dolorosa, station by station, the path that Jesus walked to the cross. Our day ends in the Church of the Holy Sepulchre, a place shared by many Christian communities, where Golgotha and the empty tomb lie beneath one roof. Candles, mosaics and centuries of faith in every corner.

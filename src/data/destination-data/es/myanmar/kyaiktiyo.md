@@ -1,6 +1,6 @@
 ---
 title: 'Kyaiktiyo - Myanmar'
-subtitle: 'La famosa Piedra-Dorada'
+subtitle: 'La famosa Roca Dorada'
 country: 'Myanmar'
 region: 'Asia'
 image: 'portada-kyaiktiyo.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
- Localizada a 200 km de Yangon a 100 metros de altura sobre el nivel del mar, al borde de un precipicio se encuentra la Pagoda Kyaiktiyo, popularmente conocida con el nombre de la roca dorada (Golden Rock en inglés). La roca dorada de Kyaiktiyo mezcla verdes paisajes, vistas privilegiadas del sur de Myanmar, misticismo y religión envueltas por las nueves y una y una Antigua leyenda.
+Al borde de un precipicio, en las verdes montañas del sur de Myanmar, una enorme roca cubierta de oro parece desafiar la gravedad. Es Kyaiktiyo, la Roca Dorada, uno de los lugares de peregrinación más sagrados del país.
+
+Cuenta la leyenda que se mantiene en equilibrio gracias a un solo cabello de Buda guardado en la pequeña pagoda de la cima. Subimos la montaña junto a los peregrinos, los vemos cubrir la roca con láminas de oro y disfrutamos de vistas increíbles por encima de las nubes. Misticismo, fe y una antigua leyenda en un lugar inolvidable.

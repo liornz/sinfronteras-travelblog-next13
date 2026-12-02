@@ -1,5 +1,5 @@
 ---
-title: 'Chiang-Mai - Thailand'
+title: 'Chiang Mai - Thailand'
 subtitle: 'The rose of northern Thailand'
 country: 'Thailand'
 region: 'Asia'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-Chiang Mai, located about 700km north of Bangkok, is one of Thailand's most visited cities. Nature, fauna, Buddhist temples, street food, flea markets and a relaxed and pleasant atmosphere for tourists are some of its main attractions offered by this fascinating and magical city.
+About 700 kilometers north of Bangkok, surrounded by mountains and rice fields, lies Chiang Mai, the Rose of the North. It is one of the most visited cities in Thailand and also one of the most relaxed.
+
+In this episode we wander among golden temples and walls covered in street art, explore its markets and street food, and get out into the green countryside around the city. We visited during the pandemic, so we got to see Chiang Mai calm and almost empty, a rare and special moment. Peace, nature and spirituality in a magical city.

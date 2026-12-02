@@ -1,6 +1,6 @@
 ---
 title: 'Valletta - Day 2'
-subtitle: 'Malta - and its Cultural Treasures'
+subtitle: 'Malta and its Cultural Treasures'
 country: 'Malta'
 region: 'Europe'
 image: 'portada-valeta-dia2.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-In this episode of Sin Fronteras we continue our tour of the Maltese capital. Valletta, like any city, has its unique identity. We'll discover some of the sites that make this city so attractive to visotors. We shall visit The Cathedral of San Juan, get to know the city's architecture and its very peculiar balconies and admire some of the key sites, which should not miss when you visit this beautiful island.
+Every city has its own signature, and Valletta has many. Today we continue our tour of the Maltese capital in search of the treasures that make it so special.
+
+We step inside the Co-Cathedral of Saint John, one of the most dazzling interiors in Europe, covered in gold, marble and works of art. Back outside we fall in love with its famous colorful wooden balconies, stop at the Triton Fountain and walk through the streets the knights once ruled. Culture, history and Mediterranean light at every corner of this warm island.

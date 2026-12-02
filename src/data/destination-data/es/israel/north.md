@@ -1,6 +1,6 @@
 ---
 title: 'Norte de Israel'
-subtitle: 'y su belleza hostorica y natural'
+subtitle: 'Su belleza histórica y natural'
 country: 'Israel'
 region: 'Middle East'
 image: 'portada-il-north.jpg'
@@ -14,4 +14,6 @@ zoom: 8
 isFeatured: false
 ---
 
-En este episodio de SinFronteras nos despedimos de Tierra Santa, visitando las ruinas de Beit Shean (scythopolis), la ciudad portuaria de Haifa, Akko y admiramos la belleza natural de las grutas de Rosh Hanikra.
+Para despedirnos de Tierra Santa viajamos al norte, donde la historia y la naturaleza se encuentran. Empezamos entre las columnas y el teatro de Beit Shean, la antigua ciudad romana de Escitópolis, derribada por un gran terremoto y que hoy resurge del polvo.
+
+Seguimos por Haifa, con los espectaculares Jardines Bahá'í que descienden por el Monte Carmelo hasta el mar, y por el puerto amurallado de Akko, con sus salas de los caballeros, sus túneles y su animado mercado. Terminamos en Rosh Hanikra, donde un teleférico nos lleva a grutas blancas talladas por el Mediterráneo en tonos azules. La despedida perfecta.
