@@ -18,6 +18,7 @@ import {
 } from '@/components/ui/navigation-menu';
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import Brand from './brand';
+import ShareButton from './share-button';
 import LanguageSwitcher from './language-switcher';
 import SocialLinks from './social-links';
 
@@ -182,6 +183,7 @@ export default function SiteHeader({ lng, countries }: Props) {
         </div>
 
         {/* Mobile */}
+        <ShareButton label={t('share')} copiedLabel={t('linkCopied')} className={'ml-auto md:hidden'} />
         <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
           <SheetTrigger asChild>
             <Button variant="ghost" size="icon-lg" aria-label={t('openMenu')} className="-mr-2 md:hidden">

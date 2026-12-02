@@ -13,5 +13,7 @@
   "language": "Language",
   "mainNav": "Main navigation",
   "footerNav": "Footer navigation",
-  "skipToContent": "Skip to content"
+  "skipToContent": "Skip to content",
+  "share": "Share",
+  "linkCopied": "Link copied"
 }

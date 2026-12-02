@@ -13,5 +13,7 @@
   "language": "Idioma",
   "mainNav": "Navegación principal",
   "footerNav": "Navegación del pie de página",
-  "skipToContent": "Saltar al contenido"
+  "skipToContent": "Saltar al contenido",
+  "share": "Compartir",
+  "linkCopied": "Enlace copiado"
 }
