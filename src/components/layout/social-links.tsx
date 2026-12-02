@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils';
 
 export const socialLinks = [
   { name: 'YouTube', href: 'https://www.youtube.com/channel/UCWeBug5IyKmZq81ulHUKwkg', Icon: FaYoutube },
-  { name: 'Instagram', href: 'https://www.instagram.com/alalufvictor.sinfronteras/', Icon: FaInstagram },
+  { name: 'Instagram', href: 'https://www.instagram.com/sinfronteras.travelblog/', Icon: FaInstagram },
   { name: 'Facebook', href: 'https://www.facebook.com/victor.alaluf', Icon: FaFacebookF },
 ];
 
