@@ -24,7 +24,7 @@ export const getAllDocuments = async (client: MongoClient, collection: string, f
     // Only public fields: the email must not reach the page (it ends up in the HTML).
     const documents = await db
         .collection(collection)
-        .find(filter, { projection: { name: 1, text: 1 } })
+        .find(filter, { projection: { name: 1, text: 1, date: 1 } })
         .sort(sort)
         .toArray();
 
@@ -32,5 +32,7 @@ export const getAllDocuments = async (client: MongoClient, collection: string, f
         _id: doc._id.toString(),
         name: String(doc.name ?? ''),
         text: String(doc.text ?? ''),
+        // Older comments may lack `date`: fall back to the ObjectId's creation time.
+        date: (doc.date instanceof Date ? doc.date : doc._id.getTimestamp()).toISOString(),
     }));
 };

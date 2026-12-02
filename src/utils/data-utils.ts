@@ -67,3 +67,14 @@ export function siteExists(country: string, locale: string, site: string) {
     getFileNamesPerCountry(country, locale).some((fileName) => stripMd(fileName) === site)
   );
 }
+
+export function getAboutData(locale: string) {
+  const fileContent = fs.readFileSync(path.join(process.cwd(), 'src', 'data', 'about', `${lang(locale)}.md`), 'utf-8');
+  const { data, content } = matter(fileContent);
+  return { greeting: String(data.greeting ?? ''), bio: content };
+}
+
+/** Number of episodes per country slug. */
+export function getEpisodeCount(country: string, locale: string) {
+  return getFileNamesPerCountry(country, locale).length;
+}

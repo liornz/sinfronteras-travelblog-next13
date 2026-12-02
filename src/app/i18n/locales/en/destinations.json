@@ -1,0 +1,8 @@
+{
+  "title": "Destinations",
+  "intro": "Pick a country and dive into the episodes — temples, markets, mountains and the people who make each place unique.",
+  "countryIntro": "Every episode filmed on the road in {{country}}.",
+  "episodes_one": "{{count}} episode",
+  "episodes_other": "{{count}} episodes",
+  "episodesHeading": "Episodes"
+}

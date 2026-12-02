@@ -3,6 +3,15 @@
   "shop": "Tienda",
   "contact": "Contacto",
   "home": "Inicio",
-  "lang": "ENG",
-  "languageSwitcher": "ENG"
+  "viewAll": "Ver todos los destinos",
+  "viewAllShort": "Ver todos",
+  "episodes_one": "{{count}} episodio",
+  "episodes_other": "{{count}} episodios",
+  "menu": "Menú",
+  "openMenu": "Abrir menú",
+  "closeMenu": "Cerrar menú",
+  "language": "Idioma",
+  "mainNav": "Navegación principal",
+  "footerNav": "Navegación del pie de página",
+  "skipToContent": "Saltar al contenido"
 }
