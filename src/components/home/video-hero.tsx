@@ -34,8 +34,8 @@ export default function VideoHero({ children }: Props) {
         aria-hidden
         className="absolute inset-0 -z-10 size-full object-cover"
       >
-        <source src="/videos/sinfronteras-intro-hd.webm" type="video/webm" />
-        <source src="/videos/sinfronteras-intro-hd.mp4" type="video/mp4" />
+        <source src="/videos/sinfronteras-intro-720.webm" type="video/webm" />
+        <source src="/videos/sinfronteras-intro-720.mp4" type="video/mp4" />
       </video>
       <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-t from-background via-black/45 to-black/30" />
       {children}
