@@ -54,6 +54,8 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
           center: position,
           zoom,
           mapId: MAP_ID,
+          // Uses the Map ID's "Dark mode" style (set in Cloud Console) to match the site.
+          colorScheme: 'DARK',
           disableDefaultUI: true,
           zoomControl: true,
           fullscreenControl: true,
