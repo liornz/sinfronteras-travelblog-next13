@@ -192,7 +192,7 @@ export default function SiteHeader({ lng, countries }: Props) {
             <SheetTitle className="sr-only">{t('menu')}</SheetTitle>
             <SheetDescription className="sr-only">{t('mainNav')}</SheetDescription>
             <div className="flex h-(--header-height) shrink-0 items-center px-4">
-              <Brand lng={lng} height={36} onClick={() => setMenuOpen(false)} />
+              <Brand lng={lng} height={48} onClick={() => setMenuOpen(false)} />
             </div>
 
             <nav aria-label={t('mainNav')} className="flex flex-1 flex-col px-4 pt-4 pb-6">

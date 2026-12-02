@@ -16,4 +16,4 @@ isFeatured: false
 
 For decades Myanmar, the former Burma, was one of the last corners of the planet to open up to travelers, and that is exactly why it has kept its authenticity intact.
 
-This short film is my invitation to the country of a thousand pagodas: the golden stupas of Yangon, the endless temples of Bagan, the royal city of Mandalay and the floating world of Inle Lake. A land of spirituality, smiles and traditions that live on in every corner. Don't leave me alone, and come with me through this wonderful world without borders.
+This short film is my invitation to the country of a thousand pagodas: the golden stupas of Yangon, the endless temples of Bagan, the royal city of Mandalay and the floating world of Inle Lake. A land of spirituality, smiles and traditions that live on in every corner. Don't leave me alone, and come with me through this wonderful world without boundaries.

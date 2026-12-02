@@ -11,7 +11,7 @@ type Props = {
   onClick?: () => void;
 };
 
-export default function Brand({ lng, className, height = 40, onClick }: Props) {
+export default function Brand({ lng, className, height = 53, onClick }: Props) {
   return (
     <Link
       href={localeHref(lng, '/')}
