@@ -1,0 +1,7 @@
+{
+  "title": "Destinos",
+  "intro": "Elige un país y sumérgete en los episodios: templos, mercados, montañas y la gente que hace único cada lugar.",
+  "countryIntro": "Todos los episodios filmados en {{country}}.",
+  "episodes_one": "{{count}} episodio",
+  "episodes_other": "{{count}} episodios"
+}

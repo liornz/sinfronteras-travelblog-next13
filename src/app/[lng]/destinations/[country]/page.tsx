@@ -1,37 +1,105 @@
-import { Metadata } from 'next';
-import AllDestinations from '../../../../old_components/destinations/all-destinations';
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { countryExists, getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '../../../../utils/data-utils';
+import { ChevronRightIcon } from 'lucide-react';
+import { useTranslation } from '@/app/i18n';
+import { languages } from '@/app/i18n/settings';
+import EpisodeCard from '@/components/destinations/episode-card';
+import { episodeTitle, localeHref } from '@/lib/utils';
+import { countryExists, getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '@/utils/data-utils';
 
-interface Props {
+type Props = {
   params: Promise<{ lng: string; country: string }>;
-}
+};
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, lng } = await params;
   if (!countryExists(country, lng)) notFound();
-  const countryData = getCountryFileData(country, lng);
-
-  return {
-    title: `Sinfronteras - Destinations in ${countryData.name}`,
-    description: `Sinfronteras Travel Blog - Destinations in ${countryData.name}`,
-  };
+  const { name } = getCountryFileData(country, lng);
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  const { t } = await useTranslation(lng, 'destinations');
+  return { title: `Sin Fronteras - ${name}`, description: t('countryIntro', { country: name }) };
 }
 
-const DestinationsPerCountry: React.FC<Props> = async ({ params }) => {
+export default async function CountryPage({ params }: Props) {
   const { lng, country } = await params;
   if (!countryExists(country, lng)) notFound();
-  const countryData = getCountryFileData(country, lng);
-  const destinations = getDestinationsPerCountry(country, lng);
-  return <AllDestinations lng={lng} destinations={destinations} country={countryData} />;
-};
+  // Server-side i18n helper (async function), not a React hook despite its name.
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  const { t } = await useTranslation(lng, 'destinations');
+  const data = getCountryFileData(country, lng);
+  const episodes = getDestinationsPerCountry(country, lng);
 
-export default DestinationsPerCountry;
+  return (
+    <>
+      <header className="relative isolate -mt-(--header-height) flex h-[52svh] min-h-80 items-end overflow-hidden md:h-[60svh]">
+        <Image
+          src={`/images/countries/${country}/${data.image}`}
+          alt=""
+          fill
+          preload
+          sizes="100vw"
+          placeholder="blur"
+          blurDataURL={data.blurDataURL}
+          className="-z-10 object-cover"
+        />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-t from-background via-black/40 to-black/50" />
+        <div className="mx-auto w-full max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">
+          <nav aria-label="Breadcrumb">
+            <ol className="m-0 flex list-none items-center gap-1 p-0 text-xs font-medium tracking-[0.14em] text-white/75 uppercase">
+              <li>
+                <Link href={localeHref(lng, '/destinations')} className="transition-colors hover:text-brand">
+                  {t('title')}
+                </Link>
+              </li>
+              <li aria-hidden>
+                <ChevronRightIcon className="size-3.5" />
+              </li>
+              <li aria-current="page" className="text-white">
+                {data.name}
+              </li>
+            </ol>
+          </nav>
+          <h1 className="mt-3 mb-0 flex items-center gap-4 font-display text-5xl leading-none font-semibold tracking-wide text-white uppercase [text-shadow:0_2px_20px_rgb(0_0_0/0.5)] sm:text-7xl">
+            <Image
+              src={`/images/countries/${country}/${data.flag}`}
+              alt=""
+              width={56}
+              height={38}
+              className="h-8 w-auto rounded-md shadow-lg sm:h-11"
+            />
+            {data.name}
+          </h1>
+          <p className="mt-3 mb-0 text-sm tracking-[0.16em] text-white/80 uppercase">
+            {t('episodes', { count: episodes.length })}
+          </p>
+        </div>
+      </header>
+
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <p className="mt-0 mb-10 max-w-2xl text-lg text-muted-foreground">{t('countryIntro', { country: data.name })}</p>
+        <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-12 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {episodes.map((e, i) => (
+            <li key={e.slug}>
+              <EpisodeCard
+                href={localeHref(lng, `/destinations/${country}/${e.slug}`)}
+                title={episodeTitle(e.title, data.name)}
+                subtitle={e.subtitle}
+                image={`/images/posters/${e.image}`}
+                blurDataURL={e.blurDataURL}
+                eyebrow={String(i + 1).padStart(2, '0')}
+              />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+}
 
 export async function generateStaticParams() {
-  const countryFileNames = getCountryFileNames('en');
-  const countriesArray = countryFileNames.map((fileName) => fileName.replace(/\.md$/, ''));
-  const pathsEN = countriesArray.map((country) => ({ country, lng: 'en' }));
-  const pathsES = countriesArray.map((country) => ({ country, lng: 'es' }));
-  return [...pathsEN, ...pathsES];
+  return languages.flatMap((lng) =>
+    getCountryFileNames('en').map((file) => ({ lng, country: file.replace(/\.md$/, '') }))
+  );
 }

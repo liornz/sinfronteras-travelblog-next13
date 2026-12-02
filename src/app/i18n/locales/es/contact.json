@@ -1,12 +1,14 @@
 {
-  "title": "Contactame",
-  "email": "Tu Correo Electronico",
-  "name": "Tu Nombre",
-  "message": "Tu Commentario",
-  "button": "Enviar",
+  "title": "Contacto",
+  "email": "Correo electrónico",
+  "name": "Nombre",
+  "message": "Mensaje",
+  "button": "Enviar mensaje",
   "validate": "¡Ingrese entradas válidas!",
   "submitting": "Enviando...",
   "invalid": "¡Entradas inválidas!",
   "success": "¡Gracias por tu mensaje!",
-  "failed": "Lo sentimos, tu mensaje no se pudo enviar. Inténtalo más tarde o escribe a travelblogsinfronteras@gmail.com."
+  "failed": "Lo sentimos, tu mensaje no se pudo enviar. Inténtalo más tarde o escribe a travelblogsinfronteras@gmail.com.",
+  "intro": "¿Preguntas sobre un destino, ideas para colaborar o un consejo de viaje para compartir? Envíame un mensaje y te responderé pronto.",
+  "orEmail": "O escribe directamente a"
 }

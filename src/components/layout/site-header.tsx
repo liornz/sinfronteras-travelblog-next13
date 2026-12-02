@@ -76,8 +76,9 @@ export default function SiteHeader({ lng, countries }: Props) {
     setMenuOpen(false);
   }
 
-  // Home opens with a full-bleed video: float the header over it until scrolled.
-  const overHero = pathname === `/${lng}` && !scrolled;
+  // Home (video) and country pages (photo hero) open full-bleed: float the header over them until scrolled.
+  const hasHero = pathname === `/${lng}` || new RegExp(`^/${lng}/destinations/[^/]+/?$`).test(pathname);
+  const overHero = hasHero && !scrolled;
 
   const isActive = (path: string) => {
     const href = localeHref(lng, path);

@@ -6,10 +6,6 @@ const nextConfig = {
     // YouTube video thumbnails for the click-to-load player.
     remotePatterns: [{ protocol: 'https', hostname: 'i.ytimg.com', pathname: '/vi/**' }],
   },
-  sassOptions: {
-    api: 'modern-compiler',
-    silenceDeprecations: ['legacy-js-api'],
-  },
 };
 
 module.exports = nextConfig;

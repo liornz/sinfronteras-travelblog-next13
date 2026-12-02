@@ -1,19 +1,16 @@
-import { Metadata } from 'next';
-import React from 'react';
-import Contact from '../../../old_components/contact-page/contact';
+import type { Metadata } from 'next';
+import ContactForm from '@/components/contact/contact-form';
 
-interface Props {
+type Props = {
   params: Promise<{ lng: string }>;
-}
+};
 
 export const metadata: Metadata = {
-  title: 'Travelblog Sinfronteras - Contact Page',
-  description: 'Contact Page - Sinfronteras Travel Blog - Contact me!',
+  title: 'Sin Fronteras - Contact',
+  description: 'Get in touch with Sin Fronteras – questions, collaborations or travel tips.',
 };
 
-const ContactPage: React.FC<Props> = async ({ params }) => {
+export default async function ContactPage({ params }: Props) {
   const { lng } = await params;
-  return <Contact lng={lng} />;
-};
-
-export default ContactPage;
+  return <ContactForm lng={lng} />;
+}

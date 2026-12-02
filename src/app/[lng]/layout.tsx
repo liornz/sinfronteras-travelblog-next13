@@ -9,10 +9,8 @@ import SiteHeader from '@/components/layout/site-header';
 import SiteFooter from '@/components/footer/site-footer';
 import CookiesProviderWrapper from '@/components/providers/cookies-provider';
 import { SerwistProvider } from '@/components/providers/serwist-provider';
-import ToastProvider from '@/components/providers/toast-provider';
 import { Toaster } from '@/components/ui/sonner';
 import { getAllCountriesData, getFileNamesPerCountry } from '@/utils/data-utils';
-import '../../../styles/globals.scss';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const oswald = Oswald({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-oswald', display: 'swap' });
@@ -75,8 +73,6 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
                             {children}
                         </main>
                         <SiteFooter lng={lng} />
-                        {/* react-toastify stays until the comments/contact forms move to sonner (phase 3). */}
-                        <ToastProvider />
                         <Toaster />
                     </CookiesProviderWrapper>
                     <SpeedInsights />
