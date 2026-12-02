@@ -5,6 +5,7 @@ import { useTranslation } from '@/app/i18n';
 import { localeHref } from '@/lib/utils';
 import Brand from '@/components/layout/brand';
 import SocialLinks from '@/components/layout/social-links';
+import { getMessages } from '@/app/i18n/messages';
 import NewsletterForm from '@/components/forms/newsletter-form';
 import victorAlaluf from '../../../public/images/logo/victoralaluf.png';
 
@@ -67,7 +68,7 @@ export default async function SiteFooter({ lng }: { lng: string }) {
         <div>
           <p className="m-0 font-display text-xl tracking-wide uppercase">{t('newsletter-main')}</p>
           <p className="mt-1.5 mb-0 text-muted-foreground">{t('newsletter-sub')}</p>
-          <NewsletterForm lng={lng} />
+          <NewsletterForm messages={await getMessages(lng, 'footer')} />
         </div>
       </div>
       <div className="border-t">

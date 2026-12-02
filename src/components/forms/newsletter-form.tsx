@@ -3,14 +3,14 @@
 import { useTransition } from 'react';
 import { ArrowRightIcon } from 'lucide-react';
 import { toast } from 'sonner';
-import { useTranslation } from '@/app/i18n/client';
+import { createT, type Messages } from '@/app/i18n/t';
 import { register } from '@/actions/newsletter-registration';
 import Honeypot from '@/components/forms/honeypot';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 
-export default function NewsletterForm({ lng }: { lng: string }) {
-  const { t } = useTranslation(lng, 'footer');
+export default function NewsletterForm({ messages }: { messages: Messages }) {
+  const t = createT(messages);
   const [pending, startTransition] = useTransition();
 
   // onSubmit, not a form action: React resets action forms even on error.

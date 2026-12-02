@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { useTranslation } from '@/app/i18n';
+import { getMessages } from '@/app/i18n/messages';
 import ContactForm from '@/components/contact/contact-form';
 
 type Props = {
@@ -15,5 +16,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ContactPage({ params }: Props) {
   const { lng } = await params;
-  return <ContactForm lng={lng} />;
+  return <ContactForm messages={await getMessages(lng, 'contact')} />;
 }

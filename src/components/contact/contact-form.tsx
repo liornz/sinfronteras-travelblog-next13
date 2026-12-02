@@ -3,7 +3,7 @@
 import { useTransition, type FormEvent } from 'react';
 import { Loader2Icon, MailIcon, SendIcon } from 'lucide-react';
 import { toast } from 'sonner';
-import { useTranslation } from '@/app/i18n/client';
+import { createT, type Messages } from '@/app/i18n/t';
 import { contact } from '@/actions/contact';
 import Honeypot from '@/components/forms/honeypot';
 import SocialLinks from '@/components/layout/social-links';
@@ -14,8 +14,8 @@ import { Textarea } from '@/components/ui/textarea';
 
 const EMAIL = 'travelblogsinfronteras@gmail.com';
 
-export default function ContactForm({ lng }: { lng: string }) {
-  const { t } = useTranslation(lng, 'contact');
+export default function ContactForm({ messages }: { messages: Messages }) {
+  const t = createT(messages);
   const [pending, startTransition] = useTransition();
 
   // onSubmit (not <form action>) so fields aren't auto-reset when the server returns an error.

@@ -3,7 +3,7 @@
 import { useTransition } from 'react';
 import { Loader2Icon, SendIcon } from 'lucide-react';
 import { toast } from 'sonner';
-import { useTranslation } from '@/app/i18n/client';
+import { createT, type Messages } from '@/app/i18n/t';
 import { addComment } from '@/actions/comments';
 import Honeypot from '@/components/forms/honeypot';
 import { Button } from '@/components/ui/button';
@@ -11,10 +11,10 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 
-type Props = { lng: string; countrySlug: string; destinationSlug: string };
+type Props = { lng: string; countrySlug: string; destinationSlug: string; messages: Messages };
 
-export default function CommentForm({ lng, countrySlug, destinationSlug }: Props) {
-  const { t } = useTranslation(lng, 'comments');
+export default function CommentForm({ lng, countrySlug, destinationSlug, messages }: Props) {
+  const t = createT(messages);
   const [pending, startTransition] = useTransition();
 
   // onSubmit, not a form action: React resets action forms even on error, losing the visitor's text.

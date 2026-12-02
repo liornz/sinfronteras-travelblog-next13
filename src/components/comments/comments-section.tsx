@@ -1,6 +1,7 @@
 import { MessageCircleIcon } from 'lucide-react';
 import { useTranslation } from '@/app/i18n';
 import { connectDatabase, getAllDocuments } from '@/utils/mongodb-utils';
+import { getMessages } from '@/app/i18n/messages';
 import CommentForm from './comment-form';
 
 type Props = { lng: string; countrySlug: string; destinationSlug: string };
@@ -45,7 +46,7 @@ export default async function CommentsSection({ lng, countrySlug, destinationSlu
       </h2>
       <p className="mt-2 mb-6 text-muted-foreground">{t('title')}</p>
 
-      <CommentForm lng={lng} countrySlug={countrySlug} destinationSlug={destinationSlug} />
+      <CommentForm lng={lng} countrySlug={countrySlug} destinationSlug={destinationSlug} messages={await getMessages(lng, 'comments')} />
 
       {comments.length === 0 ? (
         <p className="mt-8 mb-0 text-center text-sm text-muted-foreground">{t('empty')}</p>

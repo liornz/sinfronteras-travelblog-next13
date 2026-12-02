@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRightIcon, MenuIcon } from 'lucide-react';
-import { useTranslation } from '@/app/i18n/client';
+import { createT, type Messages } from '@/app/i18n/t';
 import { cn, localeHref } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import {
@@ -27,6 +27,8 @@ export type NavCountry = { name: string; slug: string; image: string; flag: stri
 type Props = {
   lng: string;
   countries: NavCountry[];
+  /** 'nav' namespace strings, loaded on the server. */
+  messages: Messages;
 };
 
 const countryImage = (c: NavCountry) => `/images/countries/${c.slug}/${c.image}`;
@@ -64,8 +66,8 @@ function useScrollState() {
   return state;
 }
 
-export default function SiteHeader({ lng, countries }: Props) {
-  const { t } = useTranslation(lng, 'nav');
+export default function SiteHeader({ lng, countries, messages }: Props) {
+  const t = createT(messages);
   const pathname = usePathname();
   const { scrolled, hidden } = useScrollState();
   const [menuOpen, setMenuOpen] = React.useState(false);
