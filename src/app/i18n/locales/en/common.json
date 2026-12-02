@@ -8,7 +8,7 @@
   "select": "Choose your destination",
   "selectSub": "{{countries}} countries · {{episodes}} episodes. Where to next?",
   "featured": "Featured episodes",
-  "featuredSub": "Hand-picked chapters to start with.",
+  "featuredSub": "A new selection on every visit. Where will you start?",
   "dest": "Destinations in",
   "play": "Play video",
   "close": "Close"

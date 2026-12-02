@@ -49,11 +49,12 @@ export function getDestinationsPerCountry(country: string, locale: string) {
   return getFileNamesPerCountry(country, locale).map((file) => getFileData(country, locale, file));
 }
 
+export function getAllDestinations(locale: string): post[] {
+  return getCountryFileNames(locale).flatMap((fileName) => getDestinationsPerCountry(stripMd(fileName), locale));
+}
+
 export function getFeaturedDestinations(locale: string) {
-  const destinations: post[] = getCountryFileNames(locale).flatMap((fileName) =>
-    getDestinationsPerCountry(stripMd(fileName), locale)
-  );
-  return destinations.filter((destination) => destination.isFeatured === true);
+  return getAllDestinations(locale).filter((destination) => destination.isFeatured === true);
 }
 
 // URL params are user input: only accept slugs that exist on disk (unknown → 404).

@@ -3,12 +3,12 @@ import MarkDown from 'react-markdown';
 import { ArrowDownIcon, ArrowRightIcon } from 'lucide-react';
 import { useTranslation } from '@/app/i18n';
 import CountryCard from '@/components/destinations/country-card';
-import EpisodeCard from '@/components/destinations/episode-card';
+import FeaturedEpisodes, { type FeaturedItem } from '@/components/home/featured-episodes';
 import VideoHero from '@/components/home/video-hero';
 import VideoThumb from '@/components/video/video-thumb';
 import { Button } from '@/components/ui/button';
 import { episodeTitle, localeHref } from '@/lib/utils';
-import { getAboutData, getAllCountriesData, getEpisodeCount, getFeaturedDestinations } from '@/utils/data-utils';
+import { getAboutData, getAllCountriesData, getAllDestinations, getEpisodeCount } from '@/utils/data-utils';
 import { languages } from '../i18n/settings';
 
 type Props = {
@@ -32,7 +32,21 @@ export default async function HomePage({ params }: Props) {
   const countries = getAllCountriesData(lng).map((c) => ({ ...c, episodes: getEpisodeCount(c.slug, lng) }));
   const totalEpisodes = countries.reduce((sum, c) => sum + c.episodes, 0);
   const countryName = Object.fromEntries(countries.map((c) => [c.slug, c.name]));
-  const featured = getFeaturedDestinations(lng);
+  const episodes: (FeaturedItem & { isFeatured: boolean })[] = getAllDestinations(lng).map((e) => {
+    const name = countryName[e.countrySlug] ?? e.country;
+    return {
+      key: `${e.countrySlug}/${e.slug}`,
+      country: e.countrySlug,
+      href: localeHref(lng, `/destinations/${e.countrySlug}/${e.slug}`),
+      title: episodeTitle(e.title, name),
+      subtitle: e.subtitle,
+      eyebrow: name,
+      image: `/images/posters/${e.image}`,
+      blurDataURL: e.blurDataURL,
+      isFeatured: e.isFeatured === true,
+    };
+  });
+  const featured = episodes.filter((e) => e.isFeatured).slice(0, 3);
   const { greeting, bio } = getAboutData(lng);
   const videoLabels = { play: t('play'), close: t('close') };
 
@@ -107,20 +121,7 @@ export default async function HomePage({ params }: Props) {
               {t('featured')}
             </h2>
             <p className="mt-2 mb-10 text-muted-foreground">{t('featuredSub')}</p>
-            <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-10 p-0 sm:grid-cols-2 lg:grid-cols-3">
-              {featured.map((e) => (
-                <li key={`${e.countrySlug}/${e.slug}`}>
-                  <EpisodeCard
-                    href={localeHref(lng, `/destinations/${e.countrySlug}/${e.slug}`)}
-                    title={episodeTitle(e.title, countryName[e.countrySlug] ?? e.country)}
-                    subtitle={e.subtitle}
-                    eyebrow={countryName[e.countrySlug] ?? e.country}
-                    image={`/images/posters/${e.image}`}
-                    blurDataURL={e.blurDataURL}
-                  />
-                </li>
-              ))}
-            </ul>
+            <FeaturedEpisodes episodes={episodes} initial={featured} />
           </div>
         </section>
       )}
