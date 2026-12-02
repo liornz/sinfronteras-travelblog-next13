@@ -78,6 +78,7 @@ export default async function CountryPage({ params }: Props) {
       </header>
 
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <h2 className="sr-only">{t('episodesHeading')}</h2>
         <p className="mt-0 mb-10 max-w-2xl text-lg text-muted-foreground">{t('countryIntro', { country: data.name })}</p>
         <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-12 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {episodes.map((e, i) => (

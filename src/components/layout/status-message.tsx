@@ -18,7 +18,7 @@ export default function StatusMessage({ code, title, description, children, clas
       )}
     >
       {code && (
-        <p className="m-0 font-display text-8xl leading-none font-semibold text-muted-foreground/40 sm:text-9xl">{code}</p>
+        <p aria-hidden className="m-0 font-display text-8xl leading-none font-semibold text-muted-foreground/70 sm:text-9xl">{code}</p>
       )}
       <h1 className="mt-4 mb-0 font-display text-4xl leading-tight font-medium uppercase tracking-wide text-balance">{title}</h1>
       {description && <p className="mt-3 mb-0 text-lg text-pretty text-muted-foreground">{description}</p>}

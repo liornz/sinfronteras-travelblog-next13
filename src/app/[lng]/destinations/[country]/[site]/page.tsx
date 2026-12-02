@@ -66,7 +66,7 @@ export default async function EpisodePage({ params }: Props) {
       {/* Hero: breadcrumb, title, player */}
       <header className="relative overflow-hidden">
         <div aria-hidden className="absolute inset-0 -z-10">
-          <Image src={poster(episode.image)} alt="" fill sizes="100vw" className="scale-110 object-cover opacity-25 blur-2xl" />
+          <Image src={poster(episode.image)} alt="" fill preload quality={30} sizes="50vw" className="scale-110 object-cover opacity-25 blur-2xl" />
           <div className="absolute inset-0 bg-linear-to-b from-background/40 via-background/70 to-background" />
         </div>
         <div className="mx-auto max-w-6xl px-4 pt-8 pb-10 sm:px-6 sm:pt-12 lg:px-8">
@@ -128,7 +128,7 @@ export default async function EpisodePage({ params }: Props) {
           </div>
         </section>
 
-        <aside className="lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:self-start">
+        <div className="lg:sticky lg:top-[calc(var(--header-height)+1.5rem)] lg:self-start">
           <div className="rounded-xl border bg-card p-3">
             <EpisodeMap
               location={episode.location}
@@ -147,7 +147,7 @@ export default async function EpisodePage({ params }: Props) {
               {t('watchOnYoutube')}
             </a>
           </Button>
-        </aside>
+        </div>
       </div>
 
       {/* Prev / next within the country */}

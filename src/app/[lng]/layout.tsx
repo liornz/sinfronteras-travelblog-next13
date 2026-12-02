@@ -15,12 +15,14 @@ import { getAllCountriesData, getFileNamesPerCountry } from '@/utils/data-utils'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const oswald = Oswald({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-oswald', display: 'swap' });
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ lng: string }> }): Promise<Metadata> {
+    const { lng } = await params;
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const { t } = await useTranslation(lng, 'common');
     return {
         metadataBase: new URL('https://sinfronteras-travelblog.com/'),
-        title: 'Sin Fronteras - Video Travel Blog',
-        description:
-            'An Inspiring Video Travel Blog. I would like to inspire you and share with you my passion for culture and people from all over the world',
+        title: `Sin Fronteras - ${t('heroEyebrow')}`,
+        description: t('heroSubtitle'),
         verification: {
             google: 'l0w2h2JQOHdnGVdvB0UqUOHAon8XxS24IlkTFJOqXN0',
         },

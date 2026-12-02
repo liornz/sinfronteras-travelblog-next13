@@ -11,10 +11,12 @@ type Props = {
 };
 
 // Not linked from the nav until the shop exists; kept for old links.
-export const metadata: Metadata = {
-  title: 'Sin Fronteras - Shop',
-  robots: { index: false },
-};
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lng } = await params;
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  const { t } = await useTranslation(lng, 'shop');
+  return { title: `Sin Fronteras - ${t('title')}`, robots: { index: false } };
+}
 
 export default async function ShopPage({ params }: Props) {
   const { lng } = await params;

@@ -5,6 +5,9 @@ const nextConfig = {
   images: {
     // YouTube video thumbnails for the click-to-load player.
     remotePatterns: [{ protocol: 'https', hostname: 'i.ytimg.com', pathname: '/vi/**' }],
+    formats: ['image/avif', 'image/webp'],
+    // 30: blurred backdrops.
+    qualities: [30, 75],
   },
 };
 

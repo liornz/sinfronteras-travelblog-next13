@@ -1,6 +1,7 @@
 'use client';
 
 import * as React from 'react';
+import Image from 'next/image';
 
 type Props = { children?: React.ReactNode };
 
@@ -24,13 +25,21 @@ export default function VideoHero({ children }: Props) {
 
   return (
     <div className="relative isolate overflow-hidden bg-black">
+      {/* Optimized poster is the LCP; the video paints over it once playing. */}
+      <Image
+        src="/videos/sinfronteras-intro-poster.jpg"
+        alt=""
+        fill
+        preload
+        sizes="100vw"
+        className="-z-10 object-cover"
+      />
       <video
         ref={ref}
         loop
         muted
         playsInline
         preload="none"
-        poster="/videos/sinfronteras-intro-poster.jpg"
         aria-hidden
         className="absolute inset-0 -z-10 size-full object-cover"
       >

@@ -73,7 +73,7 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
     <div
       ref={ref}
       className={cn(
-        'flex aspect-4/3 items-center justify-center overflow-hidden rounded-xl bg-muted p-4 text-center text-sm text-muted-foreground',
+        'flex aspect-video items-center lg:aspect-4/3 justify-center overflow-hidden rounded-xl bg-muted p-4 text-center text-sm text-muted-foreground',
         className
       )}
     >

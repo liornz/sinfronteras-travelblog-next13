@@ -1,14 +1,17 @@
 import type { Metadata } from 'next';
+import { useTranslation } from '@/app/i18n';
 import ContactForm from '@/components/contact/contact-form';
 
 type Props = {
   params: Promise<{ lng: string }>;
 };
 
-export const metadata: Metadata = {
-  title: 'Sin Fronteras - Contact',
-  description: 'Get in touch with Sin Fronteras – questions, collaborations or travel tips.',
-};
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lng } = await params;
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  const { t } = await useTranslation(lng, 'contact');
+  return { title: `Sin Fronteras - ${t('title')}`, description: t('intro') };
+}
 
 export default async function ContactPage({ params }: Props) {
   const { lng } = await params;
