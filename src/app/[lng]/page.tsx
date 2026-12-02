@@ -16,7 +16,10 @@ export default async function Page({ params }: Props) {
 
   return (
     <>
-      <VideoOpening />
+      {/* Full-bleed under the transparent header */}
+      <div className="-mt-(--header-height)">
+        <VideoOpening />
+      </div>
       <Hero lng={lng} />
       <AllCountries countries={countries} lng={lng} />
       <FeaturedDestinations destinations={featuredPosts} lng={lng} />

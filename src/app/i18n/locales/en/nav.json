@@ -3,6 +3,15 @@
   "shop": "Shop",
   "contact": "Contact",
   "home": "Home",
-  "lang": "ESP",
-  "languageSwitcher": "ESP"
+  "viewAll": "View all destinations",
+  "viewAllShort": "View all",
+  "episodes_one": "{{count}} episode",
+  "episodes_other": "{{count}} episodes",
+  "menu": "Menu",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "language": "Language",
+  "mainNav": "Main navigation",
+  "footerNav": "Footer navigation",
+  "skipToContent": "Skip to content"
 }
