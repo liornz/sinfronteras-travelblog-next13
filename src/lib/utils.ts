@@ -16,3 +16,9 @@ export function switchLocalePath(pathname: string, from: string, to: string) {
   if (pathname.startsWith(`/${from}/`)) return `/${to}${pathname.slice(from.length + 1)}`;
   return `/${to}${pathname}`;
 }
+
+/** "Bangkok - Thailand" → "Bangkok" (the country is shown separately). */
+export function episodeTitle(title: string, countryName: string) {
+  const escaped = countryName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return title.replace(new RegExp(`\\s*[-–]\\s*${escaped}\\s*$`, 'i'), '').trim() || title;
+}

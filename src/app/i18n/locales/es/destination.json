@@ -1,3 +1,12 @@
 {
-  "title": "SOBRE ESTE VIDEO"
+  "title": "Sobre este episodio",
+  "play": "Reproducir video",
+  "close": "Cerrar",
+  "watchOnYoutube": "Ver en YouTube",
+  "location": "Ubicación",
+  "mapFallback": "Cargando mapa…",
+  "previous": "Episodio anterior",
+  "next": "Episodio siguiente",
+  "more": "Más de {{country}}",
+  "allEpisodes": "Todos los episodios"
 }

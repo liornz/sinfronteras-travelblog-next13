@@ -1,13 +1,15 @@
 {
-  "title": "Share Your Opinion and Thoughts",
-  "email": "Your Email",
-  "name": "Your Name",
-  "comment": "Your Comment",
-  "button": "Submit",
-  "submitting": "Submitting...",
+  "title": "Share your opinion and thoughts about this episode.",
+  "email": "Email",
+  "name": "Name",
+  "comment": "Comment",
+  "button": "Post comment",
+  "submitting": "Posting…",
   "list-title": "Comments",
   "validate": "Please enter valid inputs!",
   "invalid": "Please check your email, name and comment.",
   "failed": "Something went wrong. Please try again later.",
-  "success": "Thanks for your comment!"
+  "success": "Thanks for your comment!",
+  "emailNote": "Never shown publicly.",
+  "empty": "No comments yet — be the first!"
 }

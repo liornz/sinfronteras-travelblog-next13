@@ -1,13 +1,15 @@
 {
-  "title": "Comparte tu opinión y pensamientos",
-  "email": "Tu Correo Electronico",
-  "name": "Tu Nombre",
-  "comment": "Tu Comentario",
-  "button": "Enviar",
-  "submitting": "Enviando...",
+  "title": "Comparte tu opinión y tus pensamientos sobre este episodio.",
+  "email": "Correo electrónico",
+  "name": "Nombre",
+  "comment": "Comentario",
+  "button": "Publicar comentario",
+  "submitting": "Publicando…",
   "list-title": "Comentarios",
   "validate": "¡Ingrese entradas válidas!",
   "invalid": "Revisa tu correo, nombre y comentario.",
   "failed": "Algo salió mal. Inténtalo de nuevo más tarde.",
-  "success": "¡Gracias por tu comentario!"
+  "success": "¡Gracias por tu comentario!",
+  "emailNote": "Nunca se muestra públicamente.",
+  "empty": "Aún no hay comentarios. ¡Sé el primero!"
 }

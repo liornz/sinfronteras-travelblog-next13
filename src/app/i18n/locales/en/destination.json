@@ -1,3 +1,12 @@
 {
-  "title": "ABOUT THIS VIDEO"
+  "title": "About this episode",
+  "play": "Play video",
+  "close": "Close",
+  "watchOnYoutube": "Watch on YouTube",
+  "location": "Location",
+  "mapFallback": "Loading map…",
+  "previous": "Previous episode",
+  "next": "Next episode",
+  "more": "More from {{country}}",
+  "allEpisodes": "All episodes"
 }

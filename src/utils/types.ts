@@ -38,6 +38,8 @@ export type commentData = {
   _id: string;
   name: string;
   text: string;
+  /** ISO date string. */
+  date: string;
 };
 
 export type enteredCommentData = {
