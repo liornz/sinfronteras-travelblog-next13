@@ -6,7 +6,9 @@ acceptLanguage.languages(languages);
 
 export const config = {
   //   matcher: '/:lng*',
-  matcher: ['/((?!api|_next/static|_next/image|assets|images|videos|favicon.ico|sw.js|swe-worker|workbox|sitemap|manifest).*)'],
+  // Skip API, Next internals, Vercel scripts and any path with a file extension
+  // (icons, OG images, robots.txt, sitemap, sw.js, images, videos…) so they aren't redirected to /{lng}/….
+  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)'],
 };
 
 export function proxy(req: NextRequest) {
