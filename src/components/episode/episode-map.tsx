@@ -54,6 +54,8 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
           center: position,
           zoom,
           mapId: MAP_ID,
+          // Uses the Map ID's "Dark mode" style (set in Cloud Console) to match the site.
+          colorScheme: 'DARK',
           disableDefaultUI: true,
           zoomControl: true,
           fullscreenControl: true,
@@ -71,13 +73,14 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
 
   return (
     <div
-      ref={ref}
       className={cn(
-        'flex aspect-video items-center lg:aspect-4/3 justify-center overflow-hidden rounded-xl bg-muted p-4 text-center text-sm text-muted-foreground',
+        'relative flex aspect-video items-center justify-center overflow-hidden rounded-xl bg-muted p-4 text-center text-sm text-muted-foreground lg:aspect-4/3',
         className
       )}
     >
       {fallback}
+      {/* Map fills the box edge to edge; the padded fallback text stays underneath until it paints. */}
+      <div ref={ref} className="absolute inset-0" />
     </div>
   );
 }
