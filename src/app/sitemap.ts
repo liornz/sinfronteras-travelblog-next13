@@ -1,122 +1,33 @@
+import type { MetadataRoute } from 'next';
+import { languages } from '@/app/i18n/settings';
+import { SITE_URL } from '@/lib/utils';
 import { getCountryFileNames, getFileNamesPerCountry } from '@/utils/data-utils';
-import { MetadataRoute } from 'next';
 
-type destinationsPerCountry = {
-  countryName: string;
-  destinations: string[];
-};
+const stripMd = (f: string) => f.replace(/\.md$/, '');
 
-const BASE_URL = 'https://sinfronteras-travelblog.com';
-
-function generateSiteMap(allDestinations: destinationsPerCountry[]) {
-  return [
-    {
-      url: `${BASE_URL}/en`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/en/destinations`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/en/shop`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/en/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/es`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/es/destinations`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/es/shop`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    {
-      url: `${BASE_URL}/es/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    } as const,
-    ...allDestinations.flatMap(({ countryName }) => {
-      return [
-        {
-          url: `${BASE_URL}/en/destinations/${countryName}`,
-          lastModified: new Date(),
-          changeFrequency: 'yearly',
-          priority: 1,
-        } as const,
-        {
-          url: `${BASE_URL}/es/destinations/${countryName}`,
-          lastModified: new Date(),
-          changeFrequency: 'yearly',
-          priority: 1,
-        } as const,
-      ];
-    }),
-    ...allDestinations.flatMap(({ countryName, destinations }) => {
-      return [
-        {
-          url: `${BASE_URL}/en/destinations/${countryName}`,
-          lastModified: new Date(),
-          changeFrequency: 'yearly',
-          priority: 1,
-        } as const,
-        {
-          url: `${BASE_URL}/es/destinations/${countryName}`,
-          lastModified: new Date(),
-          changeFrequency: 'yearly',
-          priority: 1,
-        } as const,
-        ...destinations.flatMap((destination) => {
-          return [
-            {
-              url: `${BASE_URL}/en/destinations/${countryName}/${destination}`,
-              lastModified: new Date(),
-              changeFrequency: 'yearly',
-              priority: 1,
-            } as const,
-            {
-              url: `${BASE_URL}/es/destinations/${countryName}/${destination}`,
-              lastModified: new Date(),
-              changeFrequency: 'yearly',
-              priority: 1,
-            } as const,
-          ];
-        }),
-      ];
-    }),
-  ];
-}
-
+/** Every page exists in EN and ES: one entry per language, each with both as alternates. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const countries = getCountryFileNames('en');
-  const destinations = countries.map((country) => ({
-    countryName: country.replace(/\.md$/, ''),
-    destinations: getFileNamesPerCountry(country.replace(/\.md$/, ''), 'en').map((fileName) => fileName.replace(/\.md$/, '')),
-  }));
+  // No /shop: it is noindex until the shop exists. No lastModified: build time would claim
+  // every page changed on every deploy.
+  const paths: [string, number][] = [
+    ['', 1],
+    ['/destinations', 0.9],
+    ['/contact', 0.5],
+  ];
+  for (const country of getCountryFileNames('en').map(stripMd)) {
+    paths.push([`/destinations/${country}`, 0.8]);
+    for (const site of getFileNamesPerCountry(country, 'en').map(stripMd)) {
+      paths.push([`/destinations/${country}/${site}`, 0.7]);
+    }
+  }
 
-  // We generate the XML sitemap with the posts data
-  const sitemap = generateSiteMap(destinations);
-  return sitemap;
+  const url = (lng: string, path: string) => `${SITE_URL}/${lng}${path}`;
+  return paths.flatMap(([path, priority]) =>
+    languages.map((lng) => ({
+      url: url(lng, path),
+      changeFrequency: 'monthly' as const,
+      priority,
+      alternates: { languages: Object.fromEntries(languages.map((l) => [l, url(l, path)])) },
+    }))
+  );
 }

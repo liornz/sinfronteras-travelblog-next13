@@ -6,7 +6,7 @@ import { ChevronRightIcon } from 'lucide-react';
 import { useTranslation } from '@/app/i18n';
 import { languages } from '@/app/i18n/settings';
 import EpisodeCard from '@/components/destinations/episode-card';
-import { episodeTitle, localeHref } from '@/lib/utils';
+import { episodeTitle, localeHref, pageAlternates } from '@/lib/utils';
 import { countryExists, getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '@/utils/data-utils';
 
 type Props = {
@@ -19,7 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { name } = getCountryFileData(country, lng);
   // eslint-disable-next-line react-hooks/rules-of-hooks
   const { t } = await useTranslation(lng, 'destinations');
-  return { title: `Sin Fronteras - ${name}`, description: t('countryIntro', { country: name }) };
+  return {
+    title: `Sin Fronteras - ${name}`,
+    description: t('countryIntro', { country: name }),
+    alternates: pageAlternates(lng, `/destinations/${country}`),
+  };
 }
 
 export default async function CountryPage({ params }: Props) {

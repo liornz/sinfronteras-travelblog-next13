@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { useTranslation } from '@/app/i18n';
 import { languages } from '@/app/i18n/settings';
 import CountryCard from '@/components/destinations/country-card';
-import { localeHref } from '@/lib/utils';
+import { localeHref, pageAlternates } from '@/lib/utils';
 import { getAllCountriesData, getEpisodeCount } from '@/utils/data-utils';
 
 type Props = {
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lng } = await params;
   // eslint-disable-next-line react-hooks/rules-of-hooks
   const { t } = await useTranslation(lng, 'destinations');
-  return { title: `Sin Fronteras - ${t('title')}`, description: t('intro') };
+  return { title: `Sin Fronteras - ${t('title')}`, description: t('intro'), alternates: pageAlternates(lng, '/destinations') };
 }
 
 export default async function DestinationsPage({ params }: Props) {

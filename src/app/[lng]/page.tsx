@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import MarkDown from 'react-markdown';
 import { ArrowDownIcon, ArrowRightIcon } from 'lucide-react';
@@ -7,13 +8,18 @@ import FeaturedEpisodes, { type FeaturedItem } from '@/components/home/featured-
 import VideoHero from '@/components/home/video-hero';
 import VideoThumb from '@/components/video/video-thumb';
 import { Button } from '@/components/ui/button';
-import { episodeTitle, localeHref } from '@/lib/utils';
+import { episodeTitle, localeHref, pageAlternates } from '@/lib/utils';
 import { getAboutData, getAllCountriesData, getAllDestinations, getEpisodeCount } from '@/utils/data-utils';
 import { languages } from '../i18n/settings';
 
 type Props = {
   params: Promise<{ lng: string }>;
 };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lng } = await params;
+  return { alternates: pageAlternates(lng, '/') };
+}
 
 const INTRO = {
   youtubeId: 'm17_nb2weMU',

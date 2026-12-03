@@ -4,7 +4,6 @@
   "name": "Nombre",
   "message": "Mensaje",
   "button": "Enviar mensaje",
-  "validate": "¡Ingrese entradas válidas!",
   "submitting": "Enviando...",
   "invalid": "¡Entradas inválidas!",
   "success": "¡Gracias por tu mensaje!",

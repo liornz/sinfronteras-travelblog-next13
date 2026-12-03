@@ -13,7 +13,7 @@ import EpisodeCard from '@/components/destinations/episode-card';
 import EpisodeMap from '@/components/episode/episode-map';
 import YouTubeFacade from '@/components/video/youtube-facade';
 import { Button } from '@/components/ui/button';
-import { episodeTitle, localeHref } from '@/lib/utils';
+import { episodeTitle, localeHref, pageAlternates } from '@/lib/utils';
 import {
   getCountryFileData,
   getCountryFileNames,
@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     openGraph: { title, description, images: [`https://i.ytimg.com/vi/${siteData.youtubeId}/maxresdefault.jpg`] },
+    alternates: pageAlternates(lng, `/destinations/${country}/${site}`),
   };
 }
 

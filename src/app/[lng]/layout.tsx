@@ -11,6 +11,7 @@ import SiteFooter from '@/components/footer/site-footer';
 import { SerwistProvider } from '@/components/providers/serwist-provider';
 import { Toaster } from '@/components/ui/sonner';
 import { getAllCountriesData, getFileNamesPerCountry } from '@/utils/data-utils';
+import { SITE_URL } from '@/lib/utils';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const oswald = Oswald({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-oswald', display: 'swap' });
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lng: stri
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const { t } = await useTranslation(lng, 'common');
     return {
-        metadataBase: new URL('https://sinfronteras-travelblog.com/'),
+        metadataBase: new URL(SITE_URL),
         title: `Sin Fronteras - ${t('heroEyebrow')}`,
         description: t('heroSubtitle'),
         verification: {

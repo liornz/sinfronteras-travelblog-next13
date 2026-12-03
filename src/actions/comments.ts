@@ -1,6 +1,7 @@
 'use server';
 
 import { languages } from '@/app/i18n/settings';
+import { siteExists } from '@/utils/data-utils';
 import { connectDatabase, insertDucument } from '@/utils/mongodb-utils';
 import { revalidatePath } from 'next/cache';
 import { z } from 'zod';
@@ -32,6 +33,8 @@ export const addComment = async (
     text: formData.get('comment'),
   });
   if (!parsed.success || !languages.includes(lng)) return { error: 'invalid' };
+  // Slugs come from the client: only accept episodes that exist.
+  if (!siteExists(parsed.data.countrySlug, lng, parsed.data.destinationSlug)) return { error: 'invalid' };
 
   let client;
   try {

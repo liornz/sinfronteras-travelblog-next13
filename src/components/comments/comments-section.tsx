@@ -7,17 +7,19 @@ import CommentForm from './comment-form';
 type Props = { lng: string; countrySlug: string; destinationSlug: string };
 
 const getComments = async (countrySlug: string, destinationSlug: string) => {
+  let client;
   try {
-    const client = await connectDatabase();
-    const comments = await getAllDocuments(client, 'comments', { countrySlug, destinationSlug }, { _id: -1 });
-    client.close();
-    return comments;
+    client = await connectDatabase();
+    return await getAllDocuments(client, 'comments', { countrySlug, destinationSlug }, { _id: -1 });
   } catch (error) {
     // At build time, don't fail the deploy: render without comments; ISR fills them in later.
     // At runtime (ISR), rethrow so Next keeps serving the last good page instead of an empty list.
     if (process.env.NEXT_PHASE !== 'phase-production-build') throw error;
     console.error('Failed to fetch comments from MongoDB:', error);
     return [];
+  } finally {
+    // Also on failure: a leaked client holds an Atlas connection.
+    await client?.close();
   }
 };
 

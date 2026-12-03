@@ -22,3 +22,13 @@ export function episodeTitle(title: string, countryName: string) {
   const escaped = countryName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return title.replace(new RegExp(`\\s*[-–]\\s*${escaped}(?=\\s*(?:[-–]|$))`, 'gi'), '').trim() || title;
 }
+
+export const SITE_URL = 'https://sinfronteras-travelblog.com';
+
+/** Metadata `alternates` for a page: canonical in its own language + EN/ES pair. Relative to metadataBase. */
+export function pageAlternates(lng: string, path: string) {
+  return {
+    canonical: localeHref(lng, path),
+    languages: { en: localeHref('en', path), es: localeHref('es', path) },
+  };
+}

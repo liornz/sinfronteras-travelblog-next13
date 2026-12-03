@@ -1,4 +1,3 @@
-
 export type location = {
   lat: number;
   lng: number;
@@ -42,11 +41,6 @@ export type commentData = {
   date: string;
 };
 
-export type enteredCommentData = {
-  email: string;
-  name: string;
-  text: string;
-};
 
 export type countryMetaData = {
   name: string;
@@ -63,10 +57,4 @@ export type country = {
   flagBlurDataURL: string;
   image: string;
   blurDataURL: string;
-};
-
-export type enteredMessageData = {
-  email: string;
-  name: string;
-  message: string;
 };
