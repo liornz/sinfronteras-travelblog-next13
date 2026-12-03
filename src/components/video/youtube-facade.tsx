@@ -56,7 +56,7 @@ export default function YouTubeFacade({
         >
           <Image
             src={poster}
-            alt=""
+            alt={title}
             fill
             sizes={sizes}
             preload={preload}

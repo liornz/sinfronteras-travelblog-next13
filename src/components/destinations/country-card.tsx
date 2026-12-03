@@ -36,7 +36,7 @@ export default function CountryCard({
     >
       <Image
         src={image}
-        alt=""
+        alt={name}
         fill
         sizes={sizes}
         placeholder={blurDataURL ? 'blur' : 'empty'}

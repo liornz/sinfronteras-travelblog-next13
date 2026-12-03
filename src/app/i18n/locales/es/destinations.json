@@ -4,5 +4,6 @@
   "countryIntro": "Todos los episodios filmados en {{country}}.",
   "episodes_one": "{{count}} episodio",
   "episodes_other": "{{count}} episodios",
-  "episodesHeading": "Episodios"
+  "episodesHeading": "Episodios",
+  "countryMeta": "Videos de viaje por {{country}}: {{places}}. Cultura, gente e historias más allá de las rutas turísticas."
 }

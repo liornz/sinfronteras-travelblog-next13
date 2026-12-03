@@ -37,7 +37,7 @@ export default function EpisodeCard({
       <div className="relative aspect-video overflow-hidden rounded-xl bg-muted">
         <Image
           src={image}
-          alt=""
+          alt={title}
           fill
           sizes={sizes}
           placeholder={blurDataURL ? 'blur' : 'empty'}

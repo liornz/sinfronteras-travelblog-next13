@@ -29,7 +29,7 @@ export default function VideoThumb({ youtubeId, title, poster, blurDataURL, labe
       >
         <Image
           src={poster}
-          alt=""
+          alt={title}
           fill
           sizes={sizes}
           placeholder={blurDataURL ? 'blur' : 'empty'}

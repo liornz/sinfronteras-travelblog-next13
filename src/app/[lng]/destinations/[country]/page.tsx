@@ -7,6 +7,12 @@ import { useTranslation } from '@/app/i18n';
 import { languages } from '@/app/i18n/settings';
 import EpisodeCard from '@/components/destinations/episode-card';
 import { episodeTitle, localeHref, pageAlternates } from '@/lib/utils';
+import { JsonLd, PERSON_ID, abs, breadcrumbs } from '@/lib/json-ld';
+
+/** Unique place names of a country's episodes: "Yangon - Day 2" → "Yangon". */
+const placeNames = (titles: string[], country: string) => [
+  ...new Set(titles.map((t) => episodeTitle(t, country).replace(/\s*[-–]\s*(Day|Día)\s*\d+$/i, ''))),
+];
 import { countryExists, getCountryFileData, getCountryFileNames, getDestinationsPerCountry } from '@/utils/data-utils';
 
 type Props = {
@@ -16,12 +22,14 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, lng } = await params;
   if (!countryExists(country, lng)) notFound();
-  const { name } = getCountryFileData(country, lng);
+  const { name, image } = getCountryFileData(country, lng);
   // eslint-disable-next-line react-hooks/rules-of-hooks
   const { t } = await useTranslation(lng, 'destinations');
+  const places = placeNames(getDestinationsPerCountry(country, lng).map((e) => e.title), name);
   return {
-    title: `Sin Fronteras - ${name}`,
-    description: t('countryIntro', { country: name }),
+    title: `${name} – ${t('title')}`,
+    description: t('countryMeta', { country: name, places: places.join(', ') }),
+    openGraph: { images: [`/images/countries/${country}/${image}`] },
     alternates: pageAlternates(lng, `/destinations/${country}`),
   };
 }
@@ -35,12 +43,42 @@ export default async function CountryPage({ params }: Props) {
   const data = getCountryFileData(country, lng);
   const episodes = getDestinationsPerCountry(country, lng);
 
+  const pageUrl = abs(localeHref(lng, `/destinations/${country}`));
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': pageUrl,
+        url: pageUrl,
+        name: `${data.name} – Sin Fronteras`,
+        inLanguage: lng,
+        author: { '@id': PERSON_ID },
+        about: { '@type': 'Country', name: data.name },
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: episodes.map((e, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            url: abs(localeHref(lng, `/destinations/${country}/${e.slug}`)),
+            name: episodeTitle(e.title, data.name),
+          })),
+        },
+      },
+      breadcrumbs(lng, [
+        [t('title'), '/destinations'],
+        [data.name, `/destinations/${country}`],
+      ]),
+    ],
+  };
+
   return (
     <>
+      <JsonLd data={ld} />
       <header className="relative isolate -mt-(--header-height) flex h-[52svh] min-h-80 items-end overflow-hidden md:h-[60svh]">
         <Image
           src={`/images/countries/${country}/${data.image}`}
-          alt=""
+          alt={data.name}
           fill
           preload
           sizes="100vw"

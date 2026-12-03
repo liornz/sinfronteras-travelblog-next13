@@ -12,6 +12,8 @@ import { SerwistProvider } from '@/components/providers/serwist-provider';
 import { Toaster } from '@/components/ui/sonner';
 import { getAllCountriesData, getFileNamesPerCountry } from '@/utils/data-utils';
 import { SITE_URL } from '@/lib/utils';
+import { BLOG_ID, JsonLd, PERSON_ID, WEBSITE_ID, abs } from '@/lib/json-ld';
+import { socialLinks } from '@/components/layout/social-links';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const oswald = Oswald({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-oswald', display: 'swap' });
@@ -22,8 +24,15 @@ export async function generateMetadata({ params }: { params: Promise<{ lng: stri
     const { t } = await useTranslation(lng, 'common');
     return {
         metadataBase: new URL(SITE_URL),
-        title: `Sin Fronteras - ${t('heroEyebrow')}`,
+        title: { default: `Sin Fronteras - ${t('heroEyebrow')}`, template: '%s | Sin Fronteras' },
         description: t('heroSubtitle'),
+        openGraph: {
+            siteName: 'Sin Fronteras',
+            type: 'website',
+            locale: lng === 'es' ? 'es_ES' : 'en_US',
+            alternateLocale: lng === 'es' ? 'en_US' : 'es_ES',
+        },
+        twitter: { card: 'summary_large_image' },
         verification: {
             google: 'l0w2h2JQOHdnGVdvB0UqUOHAon8XxS24IlkTFJOqXN0',
         },
@@ -59,6 +68,42 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
         flag: c.flag,
         episodes: getFileNamesPerCountry(c.slug, lng).length,
     }));
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const { t: tc } = await useTranslation(lng, 'common');
+    const siteLd = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'WebSite',
+                '@id': WEBSITE_ID,
+                url: SITE_URL,
+                name: 'Sin Fronteras',
+                description: tc('heroSubtitle'),
+                inLanguage: ['en', 'es'],
+                publisher: { '@id': PERSON_ID },
+            },
+            {
+                '@type': 'Blog',
+                '@id': BLOG_ID,
+                url: abs(`/${lng}`),
+                name: `Sin Fronteras - ${tc('heroEyebrow')}`,
+                inLanguage: lng,
+                author: { '@id': PERSON_ID },
+                sameAs: socialLinks.filter((l) => l.name !== 'Facebook').map((l) => l.href),
+            },
+            {
+                '@type': 'Person',
+                '@id': PERSON_ID,
+                name: 'Victor Alaluf',
+                url: 'https://www.victoralaluf.com',
+                sameAs: [
+                    'https://www.victoralaluf.com',
+                    'https://www.facebook.com/victor.alaluf',
+                    'https://www.instagram.com/victoralalufart/',
+                ],
+            },
+        ],
+    };
     return (
         <html lang={lng} dir={dir(lng)} className={`${inter.variable} ${oswald.variable}`} suppressHydrationWarning>
             <body className="flex min-h-dvh flex-col">
@@ -76,6 +121,7 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
                         <SiteFooter lng={lng} />
                         <Toaster />
                     <SpeedInsights />
+                    <JsonLd data={siteLd} />
                 </SerwistProvider>
             </body>
         </html>

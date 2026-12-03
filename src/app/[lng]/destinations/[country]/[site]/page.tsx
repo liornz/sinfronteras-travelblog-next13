@@ -14,6 +14,14 @@ import EpisodeMap from '@/components/episode/episode-map';
 import YouTubeFacade from '@/components/video/youtube-facade';
 import { Button } from '@/components/ui/button';
 import { episodeTitle, localeHref, pageAlternates } from '@/lib/utils';
+import { BLOG_ID, JsonLd, PERSON_ID, abs, breadcrumbs } from '@/lib/json-ld';
+
+/** "Bagan (Myanmar) – A place to spread your wings": place + country first, for search. */
+function seoTitle(title: string, countryName: string, subtitle?: string) {
+  const place = episodeTitle(title, countryName);
+  const where = place.toLowerCase().includes(countryName.toLowerCase()) ? place : `${place} (${countryName})`;
+  return subtitle ? `${where} – ${subtitle}` : where;
+}
 import {
   getCountryFileData,
   getCountryFileNames,
@@ -34,12 +42,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, site, lng } = await params;
   if (!siteExists(country, lng, site)) notFound();
   const siteData = getFileData(country, lng, site);
-  const title = `Sin Fronteras - ${siteData.title}`;
+  const title = seoTitle(siteData.title, getCountryFileData(country, lng).name, siteData.subtitle);
   const description = excerpt(siteData.content) || siteData.subtitle || `Sin Fronteras Travel Blog - ${siteData.title}`;
   return {
     title,
     description,
-    openGraph: { title, description, images: [`https://i.ytimg.com/vi/${siteData.youtubeId}/maxresdefault.jpg`] },
+    openGraph: {
+      title,
+      description,
+      type: 'article',
+      ...(siteData.uploadDate && { publishedTime: siteData.uploadDate }),
+      images: [`https://i.ytimg.com/vi/${siteData.youtubeId}/maxresdefault.jpg`],
+      videos: [{ url: `https://www.youtube.com/embed/${siteData.youtubeId}` }],
+    },
     alternates: pageAlternates(lng, `/destinations/${country}/${site}`),
   };
 }
@@ -65,8 +80,53 @@ export default async function EpisodePage({ params }: Props) {
   const href = (slug: string) => localeHref(lng, `/destinations/${country}/${slug}`);
   const poster = (image: string) => `/images/posters/${image}`;
 
+  const pageUrl = abs(href(site));
+  const description = excerpt(episode.content, 300) || episode.subtitle || title;
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${pageUrl}#post`,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        headline: seoTitle(episode.title, countryName, episode.subtitle),
+        description,
+        inLanguage: lng,
+        image: [abs(poster(episode.image)), `https://i.ytimg.com/vi/${episode.youtubeId}/maxresdefault.jpg`],
+        ...(episode.uploadDate && { datePublished: episode.uploadDate }),
+        author: { '@id': PERSON_ID },
+        publisher: { '@id': PERSON_ID },
+        isPartOf: { '@id': BLOG_ID },
+        contentLocation: {
+          '@type': 'Place',
+          name: `${title}, ${countryName}`,
+          ...(episode.location && {
+            geo: { '@type': 'GeoCoordinates', latitude: episode.location.lat, longitude: episode.location.lng },
+          }),
+        },
+        video: {
+          '@type': 'VideoObject',
+          name: episode.subtitle ? `${title} – ${episode.subtitle}` : title,
+          description,
+          thumbnailUrl: [abs(poster(episode.image)), `https://i.ytimg.com/vi/${episode.youtubeId}/maxresdefault.jpg`],
+          ...(episode.uploadDate && { uploadDate: episode.uploadDate }),
+          ...(episode.duration && { duration: episode.duration }),
+          embedUrl: `https://www.youtube.com/embed/${episode.youtubeId}`,
+          url: `https://www.youtube.com/watch?v=${episode.youtubeId}`,
+        },
+      },
+      breadcrumbs(lng, [
+        [tn('destinations'), '/destinations'],
+        [countryName, `/destinations/${country}`],
+        [title, `/destinations/${country}/${site}`],
+      ]),
+    ],
+  };
+
   return (
     <article>
+      <JsonLd data={ld} />
       {/* Hero: breadcrumb, title, player */}
       <header className="relative overflow-hidden">
         <div aria-hidden className="absolute inset-0 -z-10">

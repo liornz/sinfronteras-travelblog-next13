@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lng } = await params;
   // eslint-disable-next-line react-hooks/rules-of-hooks
   const { t } = await useTranslation(lng, 'destinations');
-  return { title: `Sin Fronteras - ${t('title')}`, description: t('intro'), alternates: pageAlternates(lng, '/destinations') };
+  return { title: t('title'), description: t('intro'), alternates: pageAlternates(lng, '/destinations') };
 }
 
 export default async function DestinationsPage({ params }: Props) {

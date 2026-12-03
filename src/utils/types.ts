@@ -13,6 +13,9 @@ export type post = {
   image: string;
   blurDataURL: string;
   youtubeId: string;
+  /** YouTube publish date (ISO) and length (ISO 8601 duration), for structured data. */
+  uploadDate?: string;
+  duration?: string;
   isFeatured: boolean;
   location: location;
   zoom: number;
@@ -27,6 +30,9 @@ export type postMetaData = {
   image: string;
   blurDataURL: string;
   youtubeId: string;
+  /** YouTube publish date (ISO) and length (ISO 8601 duration), for structured data. */
+  uploadDate?: string;
+  duration?: string;
   isFeatured: boolean;
   location: location;
   zoom: number;

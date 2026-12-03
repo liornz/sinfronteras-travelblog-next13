@@ -4,5 +4,6 @@
   "countryIntro": "Every episode filmed on the road in {{country}}.",
   "episodes_one": "{{count}} episode",
   "episodes_other": "{{count}} episodes",
-  "episodesHeading": "Episodes"
+  "episodesHeading": "Episodes",
+  "countryMeta": "Travel videos from {{country}}: {{places}}. Culture, people and stories beyond the tourist trail."
 }
