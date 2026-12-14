@@ -1,6 +1,5 @@
-import Image from 'next/image';
 import Link from 'next/link';
-import logo from '../../../public/images/logo/logo_sinfronteras-417x150.png';
+import Picture from '@/components/ui/picture';
 import { cn, localeHref } from '@/lib/utils';
 
 type Props = {
@@ -11,7 +10,9 @@ type Props = {
   onClick?: () => void;
 };
 
+// Loaded eagerly but not preloaded: a preload would compete with the page's main image.
 export default function Brand({ lng, className, height = 53, onClick }: Props) {
+  const width = Math.round((height * 417) / 150);
   return (
     <Link
       href={localeHref(lng, '/')}
@@ -22,13 +23,13 @@ export default function Brand({ lng, className, height = 53, onClick }: Props) {
         className
       )}
     >
-      <Image
-        src={logo}
+      <Picture
+        src="/images/logo/logo_sinfronteras-417x150.png"
         alt=""
+        width={width}
         height={height}
-        style={{ width: 'auto', height }}
-        sizes={`${Math.round((height * 417) / 150)}px`}
-        preload
+        loading="eager"
+        style={{ width, height }}
       />
     </Link>
   );
