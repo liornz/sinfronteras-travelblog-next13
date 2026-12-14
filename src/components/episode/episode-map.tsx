@@ -17,10 +17,14 @@ type Props = {
 // AdvancedMarkerElement requires a map with a Map ID.
 const MAP_ID = 'b0de74bbbae1b2d33e43a71f';
 
-/** Google map with a marker; the Maps JS only loads once the map scrolls near the viewport. */
+/**
+ * Google map with a marker. The Maps JS (~400 KB with tiles) only loads once the page has finished
+ * loading and the map is near the viewport, so it never competes with the page's main image.
+ */
 export default function EpisodeMap({ location, zoom, googleApiKey, fallback, className }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const [pageLoaded, setPageLoaded] = useState(false);
   // Primitives as deps: the location object is new on every render, which used to rebuild the map.
   const lat = location?.lat;
   const lng = location?.lng;
@@ -42,7 +46,21 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
   }, []);
 
   useEffect(() => {
-    if (!visible || lat === undefined || lng === undefined) return;
+    let idle = 0;
+    const start = () => {
+      idle = window.requestIdleCallback?.(() => setPageLoaded(true), { timeout: 2000 }) ?? window.setTimeout(() => setPageLoaded(true), 0);
+    };
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+    return () => {
+      window.removeEventListener('load', start);
+      if (window.cancelIdleCallback) window.cancelIdleCallback(idle);
+      else window.clearTimeout(idle);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!visible || !pageLoaded || lat === undefined || lng === undefined) return;
     let cancelled = false;
     setOptions({ key: googleApiKey, v: 'weekly' });
 
@@ -69,7 +87,7 @@ export default function EpisodeMap({ location, zoom, googleApiKey, fallback, cla
     return () => {
       cancelled = true;
     };
-  }, [visible, googleApiKey, lat, lng, zoom]);
+  }, [visible, pageLoaded, googleApiKey, lat, lng, zoom]);
 
   return (
     <div
