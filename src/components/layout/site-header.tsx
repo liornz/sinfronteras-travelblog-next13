@@ -113,7 +113,7 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
         <Brand lng={lng} />
 
         {/* Desktop */}
-        <div className="hidden items-center gap-5 md:flex">
+        <div className="hidden items-center gap-5 md:ml-auto md:flex">
           <NavigationMenu aria-label={t('mainNav')}>
             <NavigationMenuList>
               <NavigationMenuItem>
@@ -184,8 +184,20 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
           <LanguageSwitcher lng={lng} label={t('language')} inverted={overHero} />
         </div>
 
+        {/* All screens */}
+        <ShareButton
+          labels={{
+            share: t('share'),
+            shareVia: t('shareVia'),
+            copyLink: t('copyLink'),
+            copied: t('linkCopied'),
+            qrCode: t('qrCode'),
+            qr: { title: t('qrCode'), hint: t('qrHint'), download: t('download'), close: t('close') },
+          }}
+          className="ml-auto md:-mr-2 md:ml-1 lg:ml-3"
+        />
+
         {/* Mobile */}
-        <ShareButton label={t('share')} copiedLabel={t('linkCopied')} className={'ml-auto md:hidden'} />
         <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
           <SheetTrigger asChild>
             <Button variant="ghost" size="icon-lg" aria-label={t('openMenu')} className="-mr-2 md:hidden">
