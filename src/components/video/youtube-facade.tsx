@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import { PlayIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -54,7 +54,7 @@ export default function YouTubeFacade({
           aria-label={`${playLabel}: ${title}`}
           className="group/play absolute inset-0 size-full cursor-pointer focus-visible:outline-none"
         >
-          <Image
+          <Picture
             src={poster}
             alt={title}
             fill

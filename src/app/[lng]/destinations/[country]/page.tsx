@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ChevronRightIcon } from 'lucide-react';
@@ -76,7 +76,7 @@ export default async function CountryPage({ params }: Props) {
     <>
       <JsonLd data={ld} />
       <header className="relative isolate -mt-(--header-height) flex h-[52svh] min-h-80 items-end overflow-hidden md:h-[60svh]">
-        <Image
+        <Picture
           src={`/images/countries/${country}/${data.image}`}
           alt={data.name}
           fill
@@ -104,7 +104,7 @@ export default async function CountryPage({ params }: Props) {
             </ol>
           </nav>
           <h1 className="mt-3 mb-0 flex items-center gap-4 font-display text-5xl leading-none font-semibold tracking-wide text-white uppercase [text-shadow:0_2px_20px_rgb(0_0_0/0.5)] sm:text-7xl">
-            <Image
+            <Picture
               src={`/images/countries/${country}/${data.flag}`}
               alt=""
               width={56}

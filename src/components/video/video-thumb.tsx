@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import { PlayIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import VideoDialog from './video-dialog';
@@ -27,7 +27,7 @@ export default function VideoThumb({ youtubeId, title, poster, blurDataURL, labe
           className
         )}
       >
-        <Image
+        <Picture
           src={poster}
           alt={title}
           fill

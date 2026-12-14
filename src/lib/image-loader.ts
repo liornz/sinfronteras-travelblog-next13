@@ -7,7 +7,7 @@
  */
 type LoaderProps = { src: string; width: number; quality?: number };
 
-const RESIZED = /^\/(images|videos)\//;
+export const RESIZED = /^\/(images|videos)\//;
 
 /** URL of the pre-resized copy of a /images/... or /videos/... file at the given width. */
 export const resizedSrc = (src: string, width: number) =>
