@@ -15,5 +15,11 @@
   "footerNav": "Footer navigation",
   "skipToContent": "Skip to content",
   "share": "Share",
-  "linkCopied": "Link copied"
+  "linkCopied": "Link copied",
+  "shareVia": "Share…",
+  "copyLink": "Copy link",
+  "qrCode": "QR code",
+  "qrHint": "Scan to open this page",
+  "download": "Download",
+  "close": "Close"
 }
