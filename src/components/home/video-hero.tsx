@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 
 type Props = { children?: React.ReactNode };
 
@@ -26,7 +26,7 @@ export default function VideoHero({ children }: Props) {
   return (
     <div className="relative isolate overflow-hidden bg-black">
       {/* Optimized poster is the LCP; the video paints over it once playing. */}
-      <Image
+      <Picture
         src="/videos/sinfronteras-intro-poster.jpg"
         alt=""
         fill

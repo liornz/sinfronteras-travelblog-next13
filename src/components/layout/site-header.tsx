@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRightIcon, MenuIcon } from 'lucide-react';
@@ -131,7 +131,7 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
                               className="group/c flex items-center gap-3 rounded-lg p-2 transition-colors outline-none hover:bg-accent focus-visible:bg-accent data-active:bg-accent"
                             >
                               <span className="relative size-14 shrink-0 overflow-hidden rounded-md bg-muted">
-                                <Image
+                                <Picture
                                   src={countryImage(c)}
                                   alt=""
                                   fill
@@ -141,7 +141,7 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
                               </span>
                               <span className="min-w-0">
                                 <span className="flex items-center gap-2 font-display text-lg leading-tight tracking-wide uppercase">
-                                  <Image
+                                  <Picture
                                     src={countryFlag(c)}
                                     alt=""
                                     width={18}
@@ -236,7 +236,7 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
                             active && 'ring-2 ring-brand ring-offset-2 ring-offset-background'
                           )}
                         >
-                          <Image
+                          <Picture
                             src={countryImage(c)}
                             alt=""
                             fill
@@ -245,7 +245,7 @@ export default function SiteHeader({ lng, countries, messages }: Props) {
                           />
                           <span className="absolute inset-0 bg-linear-to-t from-black/80 via-black/15 to-transparent" />
                           <span className="absolute inset-x-0 bottom-0 flex items-center gap-1.5 p-2.5 font-display text-base leading-tight tracking-wide text-white uppercase">
-                            <Image src={countryFlag(c)} alt="" width={16} height={11} className="h-2.5 w-auto rounded-[2px]" />
+                            <Picture src={countryFlag(c)} alt="" width={16} height={11} className="h-2.5 w-auto rounded-[2px]" />
                             {capitalize(c.name)}
                           </span>
                         </Link>

@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import Link from 'next/link';
 import { PlayIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -35,7 +35,7 @@ export default function EpisodeCard({
       )}
     >
       <div className="relative aspect-video overflow-hidden rounded-xl bg-muted">
-        <Image
+        <Picture
           src={image}
           alt={title}
           fill

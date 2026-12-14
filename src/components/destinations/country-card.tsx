@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Picture from '@/components/ui/picture';
 import Link from 'next/link';
 import { ArrowUpRightIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -34,7 +34,7 @@ export default function CountryCard({
         className
       )}
     >
-      <Image
+      <Picture
         src={image}
         alt={name}
         fill
@@ -47,7 +47,7 @@ export default function CountryCard({
       <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
         <span>
           <span className="flex items-center gap-2.5 font-display text-3xl leading-none font-medium tracking-wide text-white uppercase">
-            <Image src={flag} alt="" width={28} height={19} className="h-4.5 w-auto rounded-[3px] shadow" />
+            <Picture src={flag} alt="" width={28} height={19} className="h-4.5 w-auto rounded-[3px] shadow" />
             {name}
           </span>
           <span className="mt-2 block text-xs tracking-[0.16em] text-white/75 uppercase">{meta}</span>
